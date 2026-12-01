@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f2">
+  <meta name="description" content="Halollik — ishonchli jamiyat sari birgalikda tashlangan qadam.">
+  <title>Halollik — Ishonch o'zimizdan boshlanadi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #172d28;
+      --muted: #64746e;
+      --green: #2b6b51;
+      --lime: #d3ec9f;
+      --cream: #f6f7f2;
+      --white: #fff;
+      --line: #e0e7dc;
+      --orange: #eeb878;
+      --font: "Manrope", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: var(--font);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    svg { display: block; }
+    .container { width: min(1200px, calc(100% - 64px)); margin-inline: auto; }
+    .site-header { position: relative; z-index: 5; border-bottom: 1px solid rgba(23, 45, 40, .08); }
+    .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 800; letter-spacing: -.9px; }
+    .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; background: var(--green); color: white; border-radius: 11px 11px 11px 3px; }
+    .brand-mark svg { width: 20px; }
+    .nav { display: flex; align-items: center; gap: 38px; margin-left: auto; }
+    .nav a { font-size: 13px; font-weight: 700; color: #53655d; transition: color .2s; }
+    .nav a:hover { color: var(--green); }
+    .header-cta, .button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; font-size: 13px; font-weight: 800; transition: transform .2s, background .2s; }
+    .header-cta { min-height: 46px; padding: 0 20px; border: 1px solid #cdd9ce; border-radius: 8px; }
+    .header-cta:hover, .button:hover { transform: translateY(-2px); }
+    .arrow { font-size: 18px; line-height: 1; }
+    .menu-toggle { display: none; background: none; border: 0; color: var(--ink); padding: 8px; cursor: pointer; }
+
+    .hero { overflow: hidden; }
+    .hero-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; min-height: 656px; padding-top: 55px; padding-bottom: 75px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-size: 11px; font-weight: 800; letter-spacing: 1.65px; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #75a878; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { max-width: 610px; margin-top: 24px; font-size: clamp(48px, 5.3vw, 72px); line-height: 1.1; letter-spacing: -4px; font-weight: 800; }
+    h1 span { color: var(--green); }
+    .hero-copy { max-width: 465px; margin-top: 24px; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 16px; line-height: 1.85; }
+    .hero-actions { display: flex; align-items: center; gap: 27px; margin-top: 34px; }
+    .button { min-height: 58px; padding: 0 24px; border-radius: 8px; }
+    .button-primary { background: var(--green); color: white; }
+    .button-primary:hover { background: #20553f; }
+    .text-link { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; }
+    .text-link span { font-size: 17px; }
+    .hero-note { display: flex; align-items: center; gap: 12px; margin-top: 57px; color: #718078; font-size: 11px; font-weight: 700; }
+    .note-icon { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #d5dfd4; border-radius: 50%; color: var(--green); font-size: 16px; }
+
+    .hero-art { position: relative; height: 500px; display: flex; align-items: center; justify-content: center; }
+    .art-backdrop { position: absolute; inset: 20px 2px 3px 22px; background: #e1ebdd; border-radius: 47% 47% 44% 44%; transform: rotate(-6deg); }
+    .art-backdrop::before, .art-backdrop::after { content: ""; position: absolute; border: 1px solid rgba(83, 132, 96, .18); border-radius: 50%; inset: 30px; }
+    .art-backdrop::after { inset: 70px; }
+    .art-svg { position: relative; width: 100%; max-width: 520px; filter: drop-shadow(0 26px 25px rgba(37, 75, 54, .12)); }
+    .float-card { position: absolute; display: flex; align-items: center; gap: 11px; padding: 13px 15px; background: rgba(255,255,255,.94); border: 1px solid rgba(255,255,255,.8); box-shadow: 0 15px 40px rgba(51, 82, 61, .1); border-radius: 10px; }
+    .float-card.one { top: 77px; right: 0; }
+    .float-card.two { bottom: 56px; left: 0; }
+    .float-icon { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 8px; background: #e8f4db; color: var(--green); font-size: 17px; }
+    .float-card.two .float-icon { background: #fff0dc; color: #ad743b; }
+    .float-card strong, .float-card small { display: block; }
+    .float-card strong { font-size: 11px; }
+    .float-card small { margin-top: 4px; color: #8a9a8f; font-size: 10px; }
+
+    .principles { background: white; padding: 105px 0 110px; }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 48px; }
+    .section-heading h2, .impact h2, .closing h2 { margin-top: 16px; font-size: clamp(34px, 3.5vw, 48px); line-height: 1.2; letter-spacing: -2px; }
+    .section-heading > p { max-width: 365px; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.8; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { min-height: 250px; padding: 28px; border: 1px solid #e6ece4; border-radius: 12px; transition: transform .2s, box-shadow .2s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 16px 35px rgba(31, 69, 46, .06); }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; }
+    .card-icon { width: 48px; height: 48px; display: grid; place-items: center; background: #edf5e8; color: var(--green); border-radius: 10px; }
+    .card:nth-child(2) .card-icon { background: #fff3e5; color: #a76b32; }
+    .card:nth-child(3) .card-icon { background: #eaf2ef; }
+    .card-icon svg { width: 24px; height: 24px; }
+    .card-number { color: #c7d4ca; font-size: 12px; font-weight: 700; }
+    .card h3 { margin-top: 32px; font-size: 18px; letter-spacing: -.5px; }
+    .card p { margin-top: 10px; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 14px; line-height: 1.75; }
+
+    .impact { background: #193d32; color: #fff; overflow: hidden; }
+    .impact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 90px; align-items: center; padding-top: 100px; padding-bottom: 100px; }
+    .impact .eyebrow { color: #b6d79d; }
+    .impact .eyebrow::before { background: #b6d79d; }
+    .impact h2 { max-width: 490px; }
+    .impact-copy { max-width: 440px; margin-top: 20px; color: #b8cdc0; font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.85; }
+    .impact .text-link { margin-top: 30px; color: var(--lime); }
+    .steps { display: grid; gap: 0; }
+    .step { display: flex; gap: 20px; align-items: flex-start; padding: 23px 0; border-bottom: 1px solid rgba(255,255,255,.13); }
+    .step:first-child { padding-top: 0; }
+    .step:last-child { padding-bottom: 0; border: 0; }
+    .step-number { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(207, 235, 190, .35); border-radius: 50%; color: var(--lime); font-size: 11px; font-weight: 800; }
+    .step h3 { font-size: 16px; }
+    .step p { margin-top: 7px; color: #b8cdc0; font-family: "DM Sans", sans-serif; font-size: 14px; line-height: 1.65; }
+
+    .closing { padding: 100px 0; }
+    .closing-box { position: relative; overflow: hidden; padding: 67px 40px; text-align: center; background: #e8f1df; border-radius: 16px; }
+    .closing-box::before, .closing-box::after { content: ""; position: absolute; width: 260px; height: 260px; border: 1px solid rgba(93, 145, 92, .17); border-radius: 50%; pointer-events: none; }
+    .closing-box::before { left: -90px; top: -125px; box-shadow: 0 0 0 35px #e8f1df, 0 0 0 36px rgba(93, 145, 92, .17); }
+    .closing-box::after { right: -90px; bottom: -155px; box-shadow: 0 0 0 35px #e8f1df, 0 0 0 36px rgba(93, 145, 92, .17); }
+    .closing h2 { position: relative; margin-top: 15px; }
+    .closing p { position: relative; max-width: 510px; margin: 16px auto 26px; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 15px; line-height: 1.75; }
+    .closing .button { position: relative; z-index: 1; }
+    footer { border-top: 1px solid var(--line); }
+    .footer-inner { min-height: 100px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-copy { color: #849188; font-size: 12px; }
+    .footer-link { color: #52665a; font-size: 12px; font-weight: 700; }
+    :focus-visible { outline: 3px solid #e8ac62; outline-offset: 4px; }
+
+    @media (max-width: 850px) {
+      .container { width: min(100% - 40px, 680px); }
+      .header-inner { min-height: 72px; }
+      .menu-toggle { display: block; margin-left: auto; }
+      .header-cta { display: none; }
+      .nav { display: none; position: absolute; top: 72px; left: 0; right: 0; margin: 0; padding: 18px 20px 24px; background: var(--cream); border-bottom: 1px solid var(--line); box-shadow: 0 15px 20px rgba(23,45,40,.06); }
+      .nav.is-open { display: grid; gap: 20px; }
+      .hero-inner { grid-template-columns: 1fr; gap: 10px; padding-top: 70px; padding-bottom: 55px; }
+      h1 { max-width: 650px; }
+      .hero-note { margin-top: 35px; }
+      .hero-art { height: 440px; max-width: 540px; width: 100%; margin: 0 auto; }
+      .art-backdrop { inset: 20px 25px 3px; }
+      .section-heading { align-items: start; flex-direction: column; gap: 18px; }
+      .cards { grid-template-columns: 1fr; }
+      .card { min-height: 0; }
+      .card h3 { margin-top: 24px; }
+      .impact-inner { grid-template-columns: 1fr; gap: 45px; }
+    }
+    @media (max-width: 480px) {
+      .container { width: calc(100% - 36px); }
+      .hero-inner { padding-top: 52px; }
+      h1 { font-size: 44px; letter-spacing: -2.7px; }
+      .hero-copy { font-size: 15px; }
+      .hero-actions { align-items: flex-start; flex-direction: column; gap: 20px; }
+      .hero-art { height: 340px; margin-top: 15px; }
+      .art-backdrop { inset: 15px 10px; }
+      .float-card { padding: 10px; }
+      .float-card.one { top: 40px; }
+      .float-card.two { bottom: 30px; }
+      .principles, .closing { padding: 75px 0; }
+      .impact-inner { padding-top: 75px; padding-bottom: 75px; }
+      .closing-box { padding: 55px 20px; }
+      .footer-inner { padding: 25px 0; align-items: flex-start; flex-direction: column; gap: 15px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#bosh-sahifa" aria-label="Halollik — bosh sahifa">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 19 6v5c0 4.5-2.8 7.6-7 10-4.2-2.4-7-5.5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.7 11.7 2.2 2.2 4.6-4.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        halollik<span style="color:#77a86d">.</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Menyuni ochish">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+      <nav class="nav" id="main-nav" aria-label="Asosiy navigatsiya">
+        <a href="#qadriyatlar">Qadriyatlar</a>
+        <a href="#harakat">Bizning yondashuv</a>
+        <a href="#birga">Birga boshlaymiz</a>
+      </nav>
+      <a class="header-cta" href="#birga">Birga boshlaymiz <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="bosh-sahifa">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow">Yaxshi kelajak sari</div>
+          <h1>Ishonch <span>o'zimizdan</span> boshlanadi.</h1>
+          <p class="hero-copy">Halollik — shunchaki so'z emas. Bu har kuni qilgan tanlovimiz, bir-birimizga bo'lgan hurmatimiz va kelajakka qoldiradigan izimiz.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#qadriyatlar">Batafsil tanishing <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#harakat">Bizning yondashuv <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span> Kichik qadamlar. Katta o'zgarishlar.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-backdrop"></div>
+          <svg class="art-svg" viewBox="0 0 520 470" fill="none">
+            <ellipse cx="260" cy="414" rx="174" ry="25" fill="#afc7aa" opacity=".45"/>
+            <path d="M87 374c28-5 43-17 58-43M108 371c-3-28-14-42-31-49M412 371c-17-10-27-23-32-43M411 371c5-25 17-39 35-45" stroke="#799e77" stroke-width="3" stroke-linecap="round"/>
+            <path d="M87 342c-17-1-26-12-27-24 16 1 25 9 27 24ZM109 346c3-16 13-25 27-27-1 15-10 25-27 27ZM409 343c-2-15-11-24-25-27 0 14 8 24 25 27ZM427 350c5-15 16-21 29-20-4 14-14 21-29 20Z" fill="#8bb181"/>
+            <rect x="139" y="215" width="242" height="164" rx="8" fill="#f3e5c7"/>
+            <path d="M129 215 260 145l131 70H129Z" fill="#d3a877"/>
+            <path d="M146 210 260 149l114 61H146Z" fill="#f3e5c7"/>
+            <path d="M156 224h208v13H156z" fill="#d8c3a2"/>
+            <path d="M160 246h31v112h-31zM210 246h31v112h-31zM279 246h31v112h-31zM329 246h31v112h-31z" fill="#fff9eb"/>
+            <path d="M155 240h41v10h-41zM205 240h41v10h-41zM274 240h41v10h-41zM324 240h41v10h-41zM155 352h41v10h-41zM205 352h41v10h-41zM274 352h41v10h-41zM324 352h41v10h-41z" fill="#e1ceb0"/>
+            <path d="M128 362h264v13H128zM116 375h288v13H116zM105 388h310v13H105z" fill="#e4d1b3"/>
+            <path d="M260 28c35 22 70 27 100 31v76c0 64-41 103-100 132-59-29-100-68-100-132V59c30-4 65-9 100-31Z" fill="#2b6b51"/>
+            <path d="M260 43c30 17 58 23 84 27v63c0 53-34 88-84 114-50-26-84-61-84-114V70c26-4 54-10 84-27Z" fill="#387e5d" stroke="#87b891" stroke-width="2"/>
+            <circle cx="260" cy="133" r="52" fill="#d3ec9f"/>
+            <path d="m236 133 16 16 33-35" stroke="#2b6b51" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="m119 96 4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9ZM402 173l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#e3b577"/>
+            <circle cx="402" cy="93" r="5" fill="#a2c39a"/>
+            <circle cx="114" cy="220" r="4" fill="#a2c39a"/>
+          </svg>
+          <div class="float-card one"><span class="float-icon">✦</span><span><strong>Ishonch</strong><small>Har bir qadamda</small></span></div>
+          <div class="float-card two"><span class="float-icon">♡</span><span><strong>Birgalikda</strong><small>Yaxshilik sari</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles" id="qadriyatlar">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">Biz ishonadigan qadriyatlar</div><h2>Halollikning kuchi<br>oddiy qadriyatlardadir.</h2></div>
+          <p>Adolatli va ishonchli jamiyatni qurish har birimizning kundalik tanlovimizdan boshlanadi.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 20 7v5c0 4-3 7-8 9-5-2-8-5-8-9V7l8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="card-number">01 /</span></div>
+            <h3>Halollik</h3>
+            <p>Har qanday vaziyatda to'g'ri yo'lni tanlash va so'zimizga sodiq qolish.</p>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="card-number">02 /</span></div>
+            <h3>Shaffoflik</h3>
+            <p>Ochiq muloqot qilish, savollarga javob berish va ishonchni mustahkamlash.</p>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="card-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-4 7h8L7 7ZM17 7l-4 7h8l-4-7ZM8 21h8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="card-number">03 /</span></div>
+            <h3>Adolat</h3>
+            <p>Har bir insonga teng munosabatda bo'lish va haqqoniy qarorlar qabul qilish.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact" id="harakat">
+      <div class="container impact-inner">
+        <div>
+          <div class="eyebrow">O'zgarish o'zimizdan</div>
+          <h2>Yaxshi jamiyat birgina qadamdan boshlanadi.</h2>
+          <p class="impact-copy">Halollikni hayotimizning bir qismiga aylantirish uchun katta imkoniyat kutish shart emas. Bugundan, o'zimizdan boshlash kifoya.</p>
+          <a class="text-link" href="#birga">Birga davom etamiz <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="step-number">01</span><div><h3>O'zingizdan boshlang</h3><p>Kundalik qarorlaringizda halollikni ustuvor qo'ying.</p></div></div>
+          <div class="step"><span class="step-number">02</span><div><h3>O'rnak bo'ling</h3><p>O'z harakatlaringiz bilan atrofingizdagilarga ilhom bering.</p></div></div>
+          <div class="step"><span class="step-number">03</span><div><h3>Birgalikda rivojlaning</h3><p>Ishonch va hurmatga asoslangan muhit yaratishga hissa qo'shing.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" id="birga">
+      <div class="container">
+        <div class="closing-box">
+          <div class="eyebrow">Kelajak o'z qo'limizda</div>
+          <h2>Halollikni birga tanlaymiz.</h2>
+          <p>Chunki ishonchli kelajak har birimizning bugungi tanlovimizdan boshlanadi.</p>
+          <a class="button button-primary" href="#bosh-sahifa">Yuqoriga qaytish <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#bosh-sahifa">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 19 6v5c0 4.5-2.8 7.6-7 10-4.2-2.4-7-5.5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.7 11.7 2.2 2.2 4.6-4.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        halollik<span style="color:#77a86d">.</span>
+      </a>
+      <p class="footer-copy">Halollik — ishonchli kelajak poydevori.</p>
+      <a class="footer-link" href="#bosh-sahifa">Sahifa boshiga ↑</a>
+    </div>
+  </footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const navigation = document.querySelector('#main-nav');
+
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Menyuni ochish' : 'Menyuni yopish');
+      navigation.classList.toggle('is-open', !isOpen);
+    });
+
+    navigation.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        navigation.classList.remove('is-open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Menyuni ochish');
+      }
+    });
+  </script>
+</body>
+</html>
