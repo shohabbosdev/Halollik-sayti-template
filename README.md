@@ -7,3 +7,14 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
 Sahifa stillari `css/style.css` faylida, JavaScript esa `js/` papkasida
 joylaşgan. `js/theme.js` rejimni sahifa chizilişidan oldin tanlaydi,
 `js/main.js` esa tugmalar va menyuni boşqaradi.
+
+Mini-test uçta vaziyat böyiça natija va izohlarni körsatadi; javoblar
+saqlanmaydi va yuborilmaydi. Savol-javob bölümi JavaScript’siz ham işlaydi.
+
+Qahramonlar rasmi va SVG favicon `assets/` papkasida saqlanadi.
+
+Interaktiv hikoya `js/story.js` orqali işlaydi. Tanlovlar serverga
+yuborilmaydi va saqlanmaydi.
+
+Ulaşiş preview rasmi `assets/preview.jpg` faylida. Canonical va ijtimoiy
+tarmoq metadata manzillari `https://www.halollik.uz/` domeniga moslangan.
