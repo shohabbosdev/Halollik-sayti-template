@@ -1,6 +1,6 @@
 :root {
   --ink: #172d28;
-  --muted: #64746e;
+  --muted: #596b61;
   --green: #2b6b51;
   --lime: #d3ec9f;
   --cream: #f6f7f2;
@@ -54,14 +54,15 @@ h1 span { color: var(--green); }
 .button-primary:hover { background: #20553f; }
 .text-link { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 800; }
 .text-link span { font-size: 17px; }
-.hero-note { display: flex; align-items: center; gap: 12px; margin-top: 57px; color: #718078; font-size: 11px; font-weight: 700; }
+.hero-note { display: flex; align-items: center; gap: 12px; margin-top: 57px; color: #63746a; font-size: 11px; font-weight: 700; }
 .note-icon { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #d5dfd4; border-radius: 50%; color: var(--green); font-size: 16px; }
 
 .hero-art { position: relative; height: 500px; display: flex; align-items: center; justify-content: center; }
 .art-backdrop { position: absolute; inset: 20px 2px 3px 22px; background: #e1ebdd; border-radius: 47% 47% 44% 44%; transform: rotate(-6deg); }
 .art-backdrop::before, .art-backdrop::after { content: ""; position: absolute; border: 1px solid rgba(83, 132, 96, .18); border-radius: 50%; inset: 30px; }
 .art-backdrop::after { inset: 70px; }
-.hero-image { position: relative; display: block; width: min(80%, 420px); height: auto; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: center 58%; border: 6px solid #fff; border-radius: 36px; box-shadow: 0 26px 45px rgba(37, 75, 54, .18); }
+.hero-picture { position: relative; display: block; width: min(80%, 420px); }
+.hero-image { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: center 58%; border: 6px solid #fff; border-radius: 36px; box-shadow: 0 26px 45px rgba(37, 75, 54, .18); }
 .float-card { position: absolute; display: flex; align-items: center; gap: 11px; padding: 13px 15px; background: rgba(255,255,255,.94); border: 1px solid rgba(255,255,255,.8); box-shadow: 0 15px 40px rgba(51, 82, 61, .1); border-radius: 10px; }
 .float-card.one { top: 12px; right: 0; }
 .float-card.two { bottom: 10px; left: 0; }
@@ -69,7 +70,7 @@ h1 span { color: var(--green); }
 .float-card.two .float-icon { background: #fff0dc; color: #ad743b; }
 .float-card strong, .float-card small { display: block; }
 .float-card strong { font-size: 11px; }
-.float-card small { margin-top: 4px; color: #8a9a8f; font-size: 10px; }
+.float-card small { margin-top: 4px; color: #63746a; font-size: 10px; }
 
 .principles { background: white; padding: 105px 0 110px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 48px; }
@@ -83,7 +84,7 @@ h1 span { color: var(--green); }
 .card:nth-child(2) .card-icon { background: #fff3e5; color: #a76b32; }
 .card:nth-child(3) .card-icon { background: #eaf2ef; }
 .card-icon svg { width: 24px; height: 24px; }
-.card-number { color: #c7d4ca; font-size: 12px; font-weight: 700; }
+.card-number { color: #63746a; font-size: 12px; font-weight: 700; }
 .card h3 { margin-top: 32px; font-size: 18px; letter-spacing: -.5px; }
 .card p { margin-top: 10px; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: 14px; line-height: 1.75; }
 
@@ -170,7 +171,7 @@ h1 span { color: var(--green); }
 .closing .button { position: relative; z-index: 1; }
 footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 100px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-.footer-copy { color: #849188; font-size: 12px; }
+.footer-copy { color: #63746a; font-size: 12px; }
 .footer-link { color: #52665a; font-size: 12px; font-weight: 700; }
 :focus-visible { outline: 3px solid #e8ac62; outline-offset: 4px; }
 

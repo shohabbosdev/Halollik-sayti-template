@@ -11,7 +11,8 @@ joylaşgan. `js/theme.js` rejimni sahifa chizilişidan oldin tanlaydi,
 Mini-test uçta vaziyat böyiça natija va izohlarni körsatadi; javoblar
 saqlanmaydi va yuborilmaydi. Savol-javob bölümi JavaScript’siz ham işlaydi.
 
-Qahramonlar rasmi va SVG favicon `assets/` papkasida saqlanadi.
+Qahramonlar rasmi WebP formatida, moslik uçun JPEG nusxasi va SVG favicon
+`assets/` papkasida saqlanadi.
 
 Interaktiv hikoya `js/story.js` orqali işlaydi. Tanlovlar serverga
 yuborilmaydi va saqlanmaydi.
