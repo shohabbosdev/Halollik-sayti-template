@@ -41,34 +41,28 @@ navigation.addEventListener('click', (event) => {
 
 const quizForm = document.querySelector('#quiz-form');
 const quizResult = document.querySelector('#quiz-result');
-const quizScore = document.querySelector('#quiz-score');
+const quizSummary = document.querySelector('#quiz-summary');
 const quizFeedback = document.querySelector('#quiz-feedback');
 
 quizForm.addEventListener('submit', (event) => {
   event.preventDefault();
   const questions = quizForm.querySelectorAll('.quiz-question');
-  let score = 0;
   quizFeedback.replaceChildren();
 
   questions.forEach((question) => {
     const selected = question.querySelector('input:checked');
-    const isCorrect = selected && selected.value === question.dataset.answer;
-    if (isCorrect) {
-      score += 1;
-    }
-
     const feedback = document.createElement('li');
-    feedback.textContent = `${isCorrect ? 'Töğri.' : 'Qayta öylab köring.'} ${question.dataset.explanation}`;
+    feedback.textContent = selected.dataset.feedback;
     quizFeedback.append(feedback);
   });
 
-  quizScore.textContent = `Natija: ${score} / ${questions.length}`;
+  quizSummary.textContent = 'Keling, javoblaringiz haqida birga öylaymiz.';
   quizResult.hidden = false;
   quizResult.focus();
 });
 
 quizForm.addEventListener('reset', () => {
   quizResult.hidden = true;
-  quizScore.textContent = '';
+  quizSummary.textContent = '';
   quizFeedback.replaceChildren();
 });
