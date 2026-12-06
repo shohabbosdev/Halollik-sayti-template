@@ -1,35 +1,34 @@
 # Halollik-sayti-template
 
-Saytni işga tuşiriş uçun `index.html` faylini brauzerda oçing.
-Kun va tun rejimlari yuqoridagi tugma orqali almashtiriladi. Tanlangan rejim
+Saytni mahalliy muhitda işga tuşiriş uçun loyiha papkasida oddiy HTTP server
+oçing (masalan, `npx serve .` yoki `python3 -m http.server`), çunki JavaScript
+ES modullari (`type="module"`) va Service Worker HTTP protokoli orqali işlaydi.
+Vercel’da sayt töğridan-töğri statik loyiha sifatida işlaydi.
+
+Kun va tun rejimlari yuqoridagi tugma orqali almaştiriladi. Tanlangan rejim
 brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanadi.
 
-Sahifa stillari `css/style.css` faylida, JavaScript esa `js/` papkasida
-joylaşgan. `js/theme.js` rejimni sahifa chizilişidan oldin tanlaydi,
-`js/main.js` esa tugmalar va menyuni boşqaradi.
+## Loyiha tuzilmasi
 
-Mini-test uçta vaziyatda tanlangan javobga mos izoh va suhbat savollarini
-körsatadi; ball qöymaydi, javoblar saqlanmaydi va yuborilmaydi.
-Savol-javob bölümi JavaScript’siz ham işlaydi.
+- `index.html` — asosiy sahifa (semantik tuzilma, metodik qöllanma, çop etiş rejimi va JS’siz işlaydigan FAQ).
+- `404.html` — mavjud bölmagan manzillar uçun maxsus xato sahifasi.
+- `css/style.css` — CSS özgaruvçilar asosidagi yoruğ/qoronği rejim stillari, moslaşuvçan dizayn va `@media print` stillari.
+- `js/theme.js` — sahifa çizilişidan oldin kun/tun rejimini tanlaydi.
+- `js/app.js` — asosiy ES modul kirish nuqtasi; Service Worker’ni röyxatdan ötkazadi va quyidagi modullarni işga tuşiradi:
+  - `js/modules/theme-toggle.js` — mavzu tugmasi va `theme-color` metasini boşqaradi.
+  - `js/modules/navigation.js` — mobil menyuni oçiş va yopişni boşqaradi.
+  - `js/modules/quiz.js` — mini-testni `js/data/quiz-data.js` asosida yaratadi va boşqaradi.
+  - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi va boşqaradi.
+  - `js/modules/found-game.js` — «Egasi noma’lum xazina» maşqini `js/data/found-game-data.js` asosida boşqaradi.
+  - `js/modules/print.js` — metodik qöllanmani çop etiş / PDF saqlaş tugmasini boşqaradi.
+  - `js/utils/dom.js` — umumiy DOM va qulaylik (A11y) yordamçi funksiyalari.
+- `manifest.webmanifest`, `sw.js` — PWA va offline kešlaş qöllab-quvvatlaşi.
+- `vercel.json`, `robots.txt`, `sitemap.xml` — Vercel xavfsizlik/keşlaş sozlamalari va SEO fayllari.
+- `assets/` — WebP/JPEG rasmlar va SVG favicon.
 
-Qahramonlar rasmi WebP formatida, moslik uçun JPEG nusxasi va SVG favicon
-`assets/` papkasida saqlanadi.
+## Maxfiylik va pedagogik yondaşuv
 
-Interaktiv hikoyalar `js/story.js` orqali işlaydi. Maktabgaça yoshdagilar
-uçun öyinçoq haqidagi ikki qisqa vaziyat katta odam bilan birga öqişga
-möljallangan. Maktab yoshi uçun topilgan daftar va birgalikdagi rasm
-haqidagi hikoyalar bor. Bola tanlovini izoh bilan köradi, mos yöllar orasidan
-tanlashi va fikrini katta odam bilan muhokama qilişi mumkin. Hikoyalar
-arasında ötishda har birining joriy holati sahifa yopilgunça xotirada qaladi;
-tanlovlar serverga yuborilmaydi va brauzer xotirasiga yozilmaydi. Mini-test
-ball qöymaydi; har bir tanlangan javob uçun izoh beradi.
-
-`Egasi noma’lum xazina` maşqi `js/found-game.js` orqali işlaydi. 3–4,
-5–6 va 7–10 yoş guruhlari uçun ssenariylar alohida murakkablikda beriladi.
-Mashq topilmani açmasdan, mas’ul kattaga xabar beriş va egasiga xavfsiz
-qaytariş yölini örgatadi; ball qöymaydi va javoblarni saqlamaydi. Guruhda
-pedagog olib boradigan uzoq maşğulotning örnini bosmaydi. Xaltacha tasviri
-yengil SVG; Three.js sahnasi qoşilmagan.
-
-Ulaşiş preview rasmi `assets/preview.jpg` faylida. Canonical va ijtimoiy
-tarmoq metadata manzillari `https://www.halollik.uz/` domeniga moslangan.
+Mini-test va interaktiv maşqlar ball qöymaydi, javoblar serverga yuborilmaydi va
+brauzer xotirasiga yozilmaydi. `Egasi noma’lum xazina` maşqi 3–4, 5–6 va 7–10
+yoş guruhlari uçun alohida murakkablikda beriladi va guruhda pedagog olib
+boradigan uzoq maşğulotning örnini bosmaydi.

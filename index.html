@@ -24,6 +24,7 @@
   <meta name="twitter:image" content="https://www.halollik.uz/assets/preview.jpg">
   <meta name="twitter:image:alt" content="Halollik qahramonlari — uç nafar döst">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
   <script src="js/theme.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,6 +49,7 @@
         <a href="#hikoya">Hikoya</a>
         <a href="#xazina">Topilma öyini</a>
         <a href="#test">Test va savollar</a>
+        <a href="#qollanma">Qöllanma</a>
         <a href="#birga">Birga boşlaymiz</a>
       </nav>
       <a class="header-cta" href="#hikoya">Hikoyani boşlaş <span class="arrow" aria-hidden="true">↗</span></a>
@@ -128,13 +130,9 @@
       <div class="container">
         <div class="section-heading">
           <div><div class="eyebrow">Birga qaror qilamiz</div><h2 id="story-title">Döstlar bilan hikoyalar.</h2></div>
-          <p>Hikoyani tanlang. Maktabgaça yoshdagi bolalar uni ota-ona yoki tarbiyaçi bilan tinglab, tanlovlari haqida birga gaplaşishi mumkin.</p>
+          <p>Hikoyani tanlang. Maktabgaça yoşdagi bolalar uni ota-ona yoki tarbiyaçi bilan tinglab, tanlovlari haqida birga gaplaşişi mumkin.</p>
         </div>
-        <div class="story-selector" role="group" aria-label="Hikoyani tanlang" hidden>
-          <button type="button" class="story-select" aria-controls="story" aria-pressed="true"><span>Maktab yoshi</span>Topilgan daftar</button>
-          <button type="button" class="story-select" aria-controls="story-toy" aria-pressed="false"><span>Maktabgaça · kattalar bilan</span>Sevimli öyinçoq</button>
-          <button type="button" class="story-select" aria-controls="story-team" aria-pressed="false"><span>Maktab yoshi</span>Birgalikdagi rasm</button>
-        </div>
+        <div class="story-selector" role="group" aria-label="Hikoyani tanlang" hidden></div>
         <div class="story-layout">
           <div class="story-visual">
             <picture>
@@ -143,130 +141,9 @@
             </picture>
             <div class="story-caption"><span>KIÇIK HIKOYA</span><strong>Katta qadriyatlar<br>kiçik tanlovlarda.</strong></div>
           </div>
-          <div class="story-card" id="story">
-            <p class="story-label">MAKTAB YOSHI · TOPILGAN DAFTAR</p>
-            <p class="story-progress" aria-live="polite">1 / 3 · Topilma</p>
-            <div class="story-scene" data-name="Topilma">
-              <p class="story-speaker">DILNOZA</p>
-              <h3 tabindex="-1">Xonada bir daftar qoldi.</h3>
-              <p class="story-dialogue">“Men daftar topdim. Balki döstimiz uni izlayotgandir. Nima qilamiz?”</p>
-              <div class="story-choices" role="group" aria-label="Birinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Daftar egasini topiş uçun ishonçli kattadan yordam söraş mumkin." data-reflection="Nega topilgan buyumni kattaga aytiş foydali?">Işonçli katta odamga aytamiz.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Daftar boşqa bolanikidir. Egasini topişga qanday yordam bera olamiz?">Daftarni özimizga olib ketamiz.</button>
-              </div>
-            </div>
-            <div class="story-scene" data-name="Egasini izlaş" hidden>
-              <p class="story-speaker">AZIZ</p>
-              <h3 tabindex="-1">Daftar kimniki ekan?</h3>
-              <p class="story-dialogue">Döstlar katta odamga aytişdi. Aziz: “Daftar kimniki ekan? Buni qanday bilsak böladi?”</p>
-              <div class="story-choices" role="group" aria-label="Ikkinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Söraş — taxmin qilişdan yaxşi. Döstlardan yoki katta odamdan aniqlab körish mumkin." data-reflection="Daftar egasini aniqlashning yana qanday yöllari bor?">Döstlarimizdan yoki öqituvçidan söraymiz.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Taxminimiz xato bölişi mumkin. Egasini öqituvçidan yoki döstlardan sörab aniqlaylik.">Söramasdan, bir döstimizniki deymiz.</button>
-              </div>
-            </div>
-            <div class="story-scene" data-name="Xatoni tan oliş" hidden>
-              <p class="story-speaker">KAMOL</p>
-              <h3 tabindex="-1">Kamolga yordam beramiz.</h3>
-              <p class="story-dialogue">Daftar egasi topildi. Kamol daftarni kötarayotib muqovasini tasodifan bukib qöydi. Endi nima qilsa böladi?</p>
-              <div class="story-choices" role="group" aria-label="Uçinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Kamol bölganini aytib, egasidan uzr sörashi va muqovani tuzatişga yordam taklif qilişi mumkin." data-reflection="Kamol vaziyatni tuzatiş uçun yana nima qila oladi?">Bölganini aytib, uzr söraydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Agar aytiş qiyin bölsa, Kamol ishonçli kattadan gaplaşişga yordam sörashi mumkin." data-reflection="Siz qaysi ishonçli kattadan yordam sörardingiz?">Avval ishonçli kattadan yordam söraydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Yashirsa, daftar egasi nima bölganini bilmaydi. Kamolga kim yordam bera oladi?">Heç kimga aytmaydi.</button>
-              </div>
-            </div>
-            <div class="story-feedback" role="status" aria-live="polite"></div>
-            <p class="story-reflection" aria-live="polite" hidden></p>
-            <button type="button" class="button button-primary story-next" hidden>Davom etiş <span class="arrow" aria-hidden="true">→</span></button>
-            <div class="story-finish" hidden>
-              <p class="story-speaker">HIKOYANING YAKUNI</p>
-              <h3 tabindex="-1">Halollik işonçni mustahkamlaydi.</h3>
-              <p class="story-dialogue">Kamol bölganini aytib, uzr söradi. Döstlar daftarni egasiga qaytardi. Xato bölsa, rostini aytiş va yordam söraş mumkin!</p>
-              <div class="story-finish-actions">
-                <button type="button" class="button button-primary story-restart">Qayta boşlaş <span class="arrow" aria-hidden="true">↺</span></button>
-                <a class="text-link" href="#test">Mini-testga ötiş <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-            <noscript><p class="story-notice">Hikoyada tanlov qiliş uçun brauzeringizda JavaScript’ni yoqing.</p></noscript>
-          </div>
-          <div class="story-card" id="story-toy" hidden>
-            <p class="story-label">MAKTABGAÇA · KATTALAR BILAN</p>
-            <p class="story-progress" aria-live="polite">1 / 2 · Ruxsat söraş</p>
-            <div class="story-scene" data-name="Ruxsat söraş">
-              <p class="story-speaker">DILNOZA</p>
-              <h3 tabindex="-1">Azizning maşinasi.</h3>
-              <p class="story-dialogue">Dilnoza Azizning maşinasi bilan öynagisi keldi. Avval nima qilishi mumkin?</p>
-              <div class="story-choices" role="group" aria-label="Birinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Ruxsat söraş Azizning buyumini hurmat qilişga yordam beradi." data-reflection="Azizdan qanday qilib muloyim sörash mumkin?">Azizdan ruxsat söraydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Maşina Azizniki. Avval undan sörab köraylik.">Maşinani söramasdan oladi.</button>
-              </div>
-            </div>
-            <div class="story-scene" data-name="Tasodifiy xato" hidden>
-              <p class="story-speaker">AZIZ</p>
-              <h3 tabindex="-1">Maşinaning ğildiragi çiqdi.</h3>
-              <p class="story-dialogue">Aziz ruxsat berdi. Dilnoza öynayotib maşinani tuşurib yubordi. Ğildiragi çiqdi. Endi nima qilishi mumkin?</p>
-              <div class="story-choices" role="group" aria-label="Ikkinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Bölganini aytiş — birga yeçim izlaşga yordam beradi." data-reflection="Dilnoza Azizga nima deb aytişi mumkin?">Azizga bölganini aytib, yordam söraydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Agar gapiriş qiyin bölsa, ishonçli katta odam Azizga aytişga yordam bera oladi." data-reflection="Qaysi katta odam Dilnozaga yordam bera oladi?">Katta odamdan gapirişga yordam söraydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Maşinani yaşirish Azizga yordam bermaydi. Dilnoza bölganini kimga ayta oladi?">Maşinani yaşirib qöyadi.</button>
-              </div>
-            </div>
-            <div class="story-feedback" role="status" aria-live="polite"></div>
-            <p class="story-reflection" aria-live="polite" hidden></p>
-            <button type="button" class="button button-primary story-next" hidden>Davom etiş <span class="arrow" aria-hidden="true">→</span></button>
-            <div class="story-finish" hidden>
-              <p class="story-speaker">HIKOYANING YAKUNI</p>
-              <h3 tabindex="-1">Birga yeçim izlaşdi.</h3>
-              <p class="story-dialogue">Dilnoza bölganini aytdi. Döstlari va katta odam bilan maşinani qanday tuzatişni öylab kördi. Xato qilganda yordam sörash mumkin.</p>
-              <div class="story-finish-actions">
-                <button type="button" class="button button-primary story-restart">Qayta boşlaş <span class="arrow" aria-hidden="true">↺</span></button>
-                <a class="text-link" href="#test">Maktab öquvçilari uçun mini-test <span aria-hidden="true">→</span></a>
-              </div>
-            </div>
-          </div>
-          <div class="story-card" id="story-team" hidden>
-            <p class="story-label">MAKTAB YOSHI · BIRGALIKDAGI RASM</p>
-            <p class="story-progress" aria-live="polite">1 / 3 · Birga işlaş</p>
-            <div class="story-scene" data-name="Birga işlaş">
-              <p class="story-speaker">AZIZ</p>
-              <h3 tabindex="-1">Uç döst rasm çizdi.</h3>
-              <p class="story-dialogue">Dilnoza, Aziz va Kamol birga boğ rasmini çizişdi. Öqituvçi: “Bu rasmni kim çizdi?” deb söradi. Aziz nima deydi?</p>
-              <div class="story-choices" role="group" aria-label="Birinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Birga qilgan işni aytiş har bir döstning hissasini tan olişga yordam beradi." data-reflection="Har bir döstning qaysi işni bajarganini aytish ham mumkinmi?">“Uçalamiz birga çizdik”, deydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Aziz rasmni döstlari bilan birga çizganini aytib, har birining hissasini tuşuntirishi mumkin." data-reflection="Birgalikda qilingan işni yana qanday tuşuntirish mumkin?">“Birga çizdik, har kim öz hissasini qöşdi”, deydi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Döstlari ham rasm çizdi. Aziz ularning mehnatini ham aytişi mumkin.">“Hammasini özim çizdim”, deydi.</button>
-              </div>
-            </div>
-            <div class="story-scene" data-name="Ismni qöşiş" hidden>
-              <p class="story-speaker">DILNOZA</p>
-              <h3 tabindex="-1">Bir ism unutildi.</h3>
-              <p class="story-dialogue">Döstlar rasmga ismlarini yozişdi. Dilnoza rasmda Kamolning ismi yöqligini kördi. Nima qilsa böladi?</p>
-              <div class="story-choices" role="group" aria-label="Ikkinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Kamolning ismini qöşiş uning mehnatini tan olişga yordam beradi." data-reflection="Kamolning ismini qöşişni döstlariga qanday aytish mumkin?">Döstlariga aytib, Kamolning ismini qöşadi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Dilnoza Kamolning ismi qolib ketganini aytib, kattadan yordam söraşi mumkin." data-reflection="Agar aytiş qiyin bölsa, kim yordam bera oladi?">Işonçli kattadan yordam söraşi mumkin.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Kamol ham rasm çizdi. Uning hissasini ham tan oliş uçun nima qiliş mumkin?">Heç narsa demay, rasmni şunday qoldiradi.</button>
-              </div>
-            </div>
-            <div class="story-scene" data-name="Mehnatni qadrlaş" hidden>
-              <p class="story-speaker">KAMOL</p>
-              <h3 tabindex="-1">Har kimning hissasi bor.</h3>
-              <p class="story-dialogue">Uçala ism qöşildi. Kamol: “Boğdagi daraxtlarni Aziz, gullarni Dilnoza, quşlarni esa men çizdim”, dedi. Döstlar nima qilişi mumkin?</p>
-              <div class="story-choices" role="group" aria-label="Uçinçi vaziyat uçun tanlovlar">
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Bir-birining mehnatini qadrlaş va rahmat aytiş birga işlaşni yoqimli qiladi." data-reflection="Döstlar bir-biriga yana qanday minnatdorçilik bildirişi mumkin?">Bir-biriga rahmat aytişadi va har kimning hissasini aytadi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-continue="true" data-feedback="Har kimning hissasini alohida aytiş ham mehnatni qadrlaş usuli." data-reflection="Döstlarning qaysi işlari rasmga qöşildi?">Rasmda har bir döst nima qilganini aytişadi.</button>
-                <button type="button" class="story-choice" aria-pressed="false" disabled data-feedback="Har bir döst rasmga öz hissasini qöşdi. Ularning mehnatini ham aytaylik.">Rasmni faqat Aziz çizdi deyişadi.</button>
-              </div>
-            </div>
-            <div class="story-feedback" role="status" aria-live="polite"></div>
-            <p class="story-reflection" aria-live="polite" hidden></p>
-            <button type="button" class="button button-primary story-next" hidden>Davom etiş <span class="arrow" aria-hidden="true">→</span></button>
-            <div class="story-finish" hidden>
-              <p class="story-speaker">HIKOYANING YAKUNI</p>
-              <h3 tabindex="-1">Birgalikdagi mehnat qadrli.</h3>
-              <p class="story-dialogue">Döstlar rasmni uçalasi çizganini aytişdi va har birining ismini yozişdi. Birga işlaganda har kimning hissasini tan oliş muhim.</p>
-              <div class="story-finish-actions">
-                <button type="button" class="button button-primary story-restart">Qayta boşlaş <span class="arrow" aria-hidden="true">↺</span></button>
-                <a class="text-link" href="#test">Mini-testga ötiş <span aria-hidden="true">→</span></a>
-              </div>
+          <div id="story-cards-root">
+            <div class="story-card">
+              <noscript><p class="story-notice">Hikoyada tanlov qiliş uçun brauzeringizda JavaScript’ni yoqing.</p></noscript>
             </div>
           </div>
         </div>
@@ -276,8 +153,8 @@
     <section class="found-game-section" id="xazina" aria-labelledby="found-game-title">
       <div class="container">
         <div class="section-heading">
-          <div><div class="eyebrow">Yangi interaktiv mashq</div><h2 id="found-game-title">Egasi noma’lum xazina.</h2></div>
-          <p>Topilgan buyum egasiga qaytishi kerak. Xaltachani ochmasdan, xavfsiz va mas’uliyatli yölni birga tanlang.</p>
+          <div><div class="eyebrow">Yangi interaktiv maşq</div><h2 id="found-game-title">Egasi noma’lum xazina.</h2></div>
+          <p>Topilgan buyum egasiga qaytişi kerak. Xaltaçani oçmasdan, xavfsiz va mas’uliyatli yölni birga tanlang.</p>
         </div>
         <div class="found-game-layout">
           <div class="found-game-visual">
@@ -304,14 +181,14 @@
           </div>
           <div class="found-game-card" id="found-item-game">
             <p class="story-label">BALL YÖQ · JAVOBLAR UÇUN MUHOKAMA BOR</p>
-            <div class="game-age-selector" role="group" aria-label="Yosh guruhini tanlang" hidden>
-              <button type="button" class="game-age-select" data-age="3-4" aria-pressed="false" disabled>3–4 yosh</button>
-              <button type="button" class="game-age-select" data-age="5-6" aria-pressed="true" disabled>5–6 yosh</button>
-              <button type="button" class="game-age-select" data-age="7-10" aria-pressed="false" disabled>7–10 yosh</button>
+            <div class="game-age-selector" role="group" aria-label="Yoş guruhini tanlang" hidden>
+              <button type="button" class="game-age-select" data-age="3-4" aria-pressed="false" disabled>3–4 yoş</button>
+              <button type="button" class="game-age-select" data-age="5-6" aria-pressed="true" disabled>5–6 yoş</button>
+              <button type="button" class="game-age-select" data-age="7-10" aria-pressed="false" disabled>7–10 yoş</button>
             </div>
             <div class="game-intro">
-              <h3>Sayr maydonchasida xaltacha topildi.</h3>
-              <p class="story-dialogue">Xaltachada egasining ismi yöq. Uni ochmasdan va xavfsiz saqlab, mas’ul katta yordamida egasiga qaytarishga kömaklaşamiz.</p>
+              <h3>Sayr maydonçasida xaltaça topildi.</h3>
+              <p class="story-dialogue">Xaltaçada egasining ismi yöq. Uni oçmasdan va xavfsiz saqlab, mas’ul katta yordamida egasiga qaytarişga kömaklaşamiz.</p>
               <p class="game-age-note"></p>
               <button type="button" class="button button-primary game-start" disabled>Öyinni başlaş <span class="arrow" aria-hidden="true">→</span></button>
             </div>
@@ -328,13 +205,13 @@
             </div>
             <div class="game-finish" hidden>
               <h3 tabindex="-1">Topilmani xavfsiz qaytardik.</h3>
-              <p class="story-dialogue">Bu musobaqa emas: egasining buyumini hurmat qilib, yordam sörashni maşq qildik.</p>
+              <p class="story-dialogue">Bu musobaqa emas: egasining buyumini hurmat qilib, yordam söraşni maşq qildik.</p>
               <ol class="game-route"></ol>
               <div class="story-finish-actions">
-                <button type="button" class="button button-primary game-restart">Yana mashq qilish <span class="arrow" aria-hidden="true">↺</span></button>
+                <button type="button" class="button button-primary game-restart">Yana maşq qiliş <span class="arrow" aria-hidden="true">↺</span></button>
               </div>
             </div>
-            <noscript><p class="story-notice">Bu interaktiv mashq uchun brauzeringizda JavaScript’ni yoqing. Haqiqiy topilmalar bilan ishlaganda muassasangiz tartibiga amal qiling.</p></noscript>
+            <noscript><p class="story-notice">Bu interaktiv maşq uçun brauzeringizda JavaScript’ni yoqing. Haqiqiy topilmalar bilan işlaganda muassasangiz tartibiga amal qiling.</p></noscript>
           </div>
         </div>
         <p class="game-disclaimer">Bu qisqa raqamli maşq guruhda pedagog bilan ötkaziladigan maşğulot örnini bosmaydi. Haqiqiy buyumni topganda mas’ul kattaga xabar bering va muassasa qoidalariga amal qiling.</p>
@@ -348,24 +225,7 @@
           <p>Uçta vaziyat haqida öylang va javob tanlang. Kiçkintoylar savollarni katta odam bilan birga körib çiqişi mumkin.</p>
         </div>
         <form class="quiz-form" id="quiz-form">
-          <fieldset class="quiz-question">
-            <legend><span class="question-number">01</span> Döstingizning qalami sizda qolib ketdi. Nima qilasiz?</legend>
-            <label class="quiz-option"><input type="radio" name="question-1" value="keep" required data-feedback="Qalam döstingizniki. Unga aytiş yoki qalamni ishonçli kattaga beriş orqali qaytarişga yordam bera olasiz."><span>Qalamni özimda olib qolaman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-1" value="return" data-feedback="Döstingizga aytiş qalamni qaytarişga yordam beradi. Agar uni topolmasangiz, ishonçli kattadan yordam söraş mumkin."><span>Döstimga aytib, qalamini qaytaraman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-1" value="adult" data-feedback="Döstingizni topa olmasangiz, qalamni öqituvçiga beriş ham egasiga yetkazişga yordam beradi."><span>Döstimni topolmasam, öqituvçiga beraman.</span></label>
-          </fieldset>
-          <fieldset class="quiz-question">
-            <legend><span class="question-number">02</span> Darsda xato qildingiz. Nima qilasiz?</legend>
-            <label class="quiz-option"><input type="radio" name="question-2" value="hide" required data-feedback="Xatoni yaşiriş uni tuzatişni qiyinlaştirishi mumkin. Ishonçli kattaga aytib, yordam söraş mumkin."><span>Xatoni yaşiraman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-2" value="explain" data-feedback="Nima bölganini aytiş boshqalarga vaziyatni tuşuniş va birga yeçim topişga yordam beradi."><span>Nima bölganini aytib, qanday tuzatişni sörayman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-2" value="adult" data-feedback="Öqituvçingizdan yordam söraş — xatoni birga tuzatişning bir yoli."><span>Öqituvçimdan yordam sörayman.</span></label>
-          </fieldset>
-          <fieldset class="quiz-question">
-            <legend><span class="question-number">03</span> Öyinda bolalar navbat kutmoqda. Sizni navbatsiz oldinga çaqirişdi. Nima qilasiz?</legend>
-            <label class="quiz-option"><input type="radio" name="question-3" value="wait" required data-feedback="Navbatni kutiş boşqa bolalarga ham imkon berişga yordam beradi."><span>Rahmat aytib, navbatimni kutaman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-3" value="clarify" data-feedback="Navbat qayerdanligini bilmasangiz, kattadan yoki navbat kutayotganlardan aniqlashtiriş mumkin."><span>Navbat qayerdanligini aniqlashtiraman.</span></label>
-            <label class="quiz-option"><input type="radio" name="question-3" value="skip" data-feedback="Navbatsiz ötib ketish boshqalarning kutişiga sabab bölişi mumkin. Navbatni birga aniqlab olaylik."><span>Boşqalardan oldinga ötaman.</span></label>
-          </fieldset>
+          <div id="quiz-questions-root"></div>
           <div class="quiz-actions">
             <button class="button button-primary" type="submit">Javoblarimni köriş <span class="arrow" aria-hidden="true">↗</span></button>
             <button class="quiz-reset" type="reset">Qayta boşlaş</button>
@@ -408,6 +268,35 @@
       </div>
     </section>
 
+    <section class="guide-section" id="qollanma" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">Ota-ona va pedagoglar uçun</div><h2 id="guide-title">Maşğulot ötkaziş qöllanmasi.</h2></div>
+          <p>Uşbu tavsiyalar bolalar bilan xavfsiz, işonçli va tanqidsiz suhbat ötkazişga yordam beradi. Maşğulot materiallarini qölda saqlaş uçun çop etişingiz mumkin.</p>
+        </div>
+        <div class="guide-grid">
+          <article class="guide-card">
+            <span class="guide-age">3–4 YOŞ</span>
+            <h3>Qisqa va örnakli suhbat</h3>
+            <p>Matnni ovoz çiqarib öqing. Boladan qisqa javob yoki işora sörang. Asosiy maqsad — muammoda katta odamga murojaat qiliş odatini şakllantiriş.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-age">5–6 YOŞ</span>
+            <h3>“Nega?” savoli bilan muhokama</h3>
+            <p>Har bir tanlovdan söng “Nega bunday qaror qildik?” deb sörang. Xato javob uçun tanbeh bermang, aksinça oqibatini birga öylab köring.</p>
+          </article>
+          <article class="guide-card">
+            <span class="guide-age">7–10 YOŞ</span>
+            <h3>Şaxsiylik va jamoa tartibi</h3>
+            <p>Şaxsiy ma’lumotlarni oşkor qilmaslik, topilmalarni muassasa tartibi böyiça qayd etiş va jamoada har kimning mehnatini tan olişni muhokama qiling.</p>
+          </article>
+        </div>
+        <div class="guide-actions">
+          <button type="button" class="button button-primary guide-print">Qöllanmani çop etiş / PDF saqlaş <span class="arrow" aria-hidden="true">⎙</span></button>
+        </div>
+      </div>
+    </section>
+
     <section class="closing" id="birga">
       <div class="container">
         <div class="closing-box">
@@ -430,8 +319,6 @@
       <a class="footer-link" href="#bosh-sahifa">Sahifa boşiga ↑</a>
     </div>
   </footer>
-  <script src="js/main.js"></script>
-  <script src="js/story.js"></script>
-  <script src="js/found-game.js"></script>
+  <script type="module" src="/js/app.js"></script>
 </body>
 </html>
