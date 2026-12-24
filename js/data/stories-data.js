@@ -2,7 +2,6 @@ export const STORIES = [
   {
     id: 'story',
     ages: ['7-10'],
-    selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Topilgan daftar',
     scenes: [
       {
@@ -82,7 +81,6 @@ export const STORIES = [
   {
     id: 'story-toy',
     ages: ['3-4', '5-6'],
-    selectorMeta: 'Maktabgaça · kattalar bilan',
     selectorTitle: 'Sevimli öyinçoq',
     scenes: [
       {
@@ -142,7 +140,6 @@ export const STORIES = [
   {
     id: 'story-team',
     ages: ['7-10'],
-    selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Birgalikdagi rasm',
     scenes: [
       {
@@ -233,7 +230,6 @@ export const STORIES = [
   },
   {
     id: 'story-change',
-    selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Ortiqça qaytim',
     ages: ['7-10'],
     scenes: [
@@ -328,7 +324,6 @@ export const STORIES = [
   },
   {
     id: 'story-promise',
-    selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Va’dada turiş',
     ages: ['7-10'],
     scenes: [
@@ -423,7 +418,6 @@ export const STORIES = [
   },
   {
     id: 'story-fair-play',
-    selectorMeta: 'Maktabgaça · kattalar bilan',
     selectorTitle: 'Halol öyin',
     ages: ['5-6'],
     scenes: [
@@ -489,4 +483,10 @@ export const STORIES = [
       linkHref: '#test'
     }
   }
+];
+
+/** Hikoyalar röyxati ajratiladigan yoş guruhlari. */
+export const STORY_GROUPS = [
+  { name: 'Maktabgaça', ages: ['3-4', '5-6'] },
+  { name: 'Maktab yoşi', ages: ['7-10'] }
 ];

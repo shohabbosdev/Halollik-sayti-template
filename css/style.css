@@ -93,7 +93,7 @@ h1 span { color: var(--green); }
 .step p { margin-top: 7px; color: #b8cdc0; font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.65; }
 
 .story-section { padding: 105px 0; background: #fff; }
-.story-selector { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
+.story-selector { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 24px; }
 .story-selector[hidden] { display: none; }
 .story-select { min-width: 0; padding: 15px 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink); cursor: pointer; text-align: left; font-size: calc(14px * var(--matn)); font-weight: 800; line-height: 1.5; }
 .story-select span { display: block; margin-bottom: 3px; color: var(--green); font-size: calc(11px * var(--matn)); font-weight: 800; }
@@ -185,9 +185,10 @@ h1 span { color: var(--green); }
 .cards-box { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 28px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 .cards-box h3 { font-size: calc(18px * var(--matn)); letter-spacing: -.4px; }
 .cards-box p { margin-top: 10px; color: var(--muted); font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.75; }
+.story-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 420px; margin-bottom: 16px; }
 .cards-ages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
-.cards-age { min-width: 0; min-height: 44px; padding: 10px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: calc(13px * var(--matn)); font-weight: 800; }
-.cards-age:hover, .cards-age[aria-pressed="true"] { border-color: var(--accent-soft-border); background: var(--accent-soft); }
+.cards-age, .story-group { min-width: 0; min-height: 44px; padding: 10px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: calc(13px * var(--matn)); font-weight: 800; }
+.cards-age:hover, .cards-age[aria-pressed="true"], .story-group:hover, .story-group[aria-pressed="true"] { border-color: var(--accent-soft-border); background: var(--accent-soft); }
 .cards-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .cards-print { min-width: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; color: var(--ink); cursor: pointer; font-size: calc(15px * var(--matn)); }
 .cards-print:last-child:nth-child(odd) { grid-column: 1 / -1; }
@@ -306,7 +307,6 @@ footer { border-top: 1px solid var(--line); }
   .cards { grid-template-columns: 1fr; }
   .impact-inner { grid-template-columns: 1fr; gap: 45px; }
   .story-selector { grid-template-columns: 1fr 1fr; }
-  .story-select:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .story-layout { grid-template-columns: 1fr; }
   .story-visual { min-height: 350px; }
   .found-game-photo { height: 150px; }
@@ -330,7 +330,6 @@ footer { border-top: 1px solid var(--line); }
   .impact-inner { padding-top: 75px; padding-bottom: 75px; }
   .story-visual { min-height: 280px; }
   .found-game-photo { height: 125px; }
-  .story-selector { grid-template-columns: 1fr; }
   .story-card { padding: 24px 20px; }
   .found-game-card { padding: 24px 20px; }
   .closing-box { padding: 55px 20px; }
@@ -363,7 +362,7 @@ footer { border-top: 1px solid var(--line); }
   .print-answer h3 { font: 800 11pt/1.3 var(--font); }
   .print-answer ul { margin: 1mm 0; padding: 0; list-style: none; }
   .print-answer em { font-style: normal; font-weight: 700; white-space: nowrap; }
-  .winter-snow, .winter-greeting, .site-header, .hero-art, .hero-actions, .story-visual, .found-game-photo, .story-selector, .story-next, .story-restart, .game-age-selector, .game-start, .game-next, .game-restart, .quiz-actions, .guide-actions, .closing, footer { display: none !important; }
+  .winter-snow, .winter-greeting, .site-header, .hero-art, .hero-actions, .story-visual, .found-game-photo, .story-groups, .story-selector, .story-next, .story-restart, .game-age-selector, .game-start, .game-next, .game-restart, .quiz-actions, .guide-actions, .closing, footer { display: none !important; }
   .principles, .impact, .story-section, .found-game-section, .quiz-section, .faq-section, .guide-section { padding: 24px 0; background: #fff !important; color: #000 !important; }
   .impact *, .card p, .guide-card p, .story-dialogue, .game-prompt { color: #222 !important; }
   .story-layout, .impact-inner, .faq-inner { grid-template-columns: 1fr; gap: 16px; }

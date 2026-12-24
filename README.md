@@ -25,7 +25,7 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/theme-toggle.js` — mavzu tugmasi va `theme-color` metasini boşqaradi.
   - `js/modules/navigation.js` — mobil menyuni oçiş va yopişni boşqaradi.
   - `js/modules/quiz.js` — mini-testni `js/data/quiz-data.js` asosida yaratadi va boşqaradi.
-  - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi va boşqaradi.
+  - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi, yoş böyiça ajratadi va boşqaradi.
   - `js/modules/found-game.js` — «Topilma öyini» maşqini `js/data/found-game-data.js` asosida boşqaradi.
   - `js/modules/print.js` — metodik qöllanma va vaziyat kartoçkalarini çop etişni boşqaradi.
   - `js/modules/settings.js` — «Aa» paneli: alifbo va matn hajmini tanlaş, tanlovni saqlaş.

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { STORIES } from '../js/data/stories-data.js';
+import { STORIES, STORY_GROUPS } from '../js/data/stories-data.js';
 import { QUIZ_QUESTIONS } from '../js/data/quiz-data.js';
 import { AGE_GROUPS } from '../js/data/found-game-data.js';
 import { cardsForAge, topicsForAge } from '../js/utils/cards.js';
@@ -56,6 +56,13 @@ test('mavzular birga yoş guruhining hamma kartoçkalarini qamraydi', () => {
     assert.equal(counts.reduce((sum, count) => sum + count, 0), cardsForAge(age).length, age);
   }
   assert.equal(cardsForAge('7-10', 'Ortiqça qaytim')[0].number, 1);
+});
+
+test('har bir hikoya röyxatdagi bitta yoş guruhiga tuşadi', () => {
+  for (const story of STORIES) {
+    const groups = STORY_GROUPS.filter(({ ages }) => story.ages.some((age) => ages.includes(age)));
+    assert.equal(groups.length, 1, story.id);
+  }
 });
 
 test('hikoya va öyinda tavsiya etilgan javob doim birinçi turmaydi', () => {

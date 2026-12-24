@@ -1,4 +1,4 @@
-import { STORIES } from '../data/stories-data.js';
+import { STORIES, STORY_GROUPS } from '../data/stories-data.js';
 import { setPressedState, updateFeedbackPanel, focusElement } from '../utils/dom.js';
 import { shiftChoices } from '../utils/order.js';
 
@@ -7,6 +7,11 @@ function createEl(tag, className, text) {
   if (className) el.className = className;
   if (text !== undefined) el.textContent = text;
   return el;
+}
+
+function agesLabel(ages) {
+  const numbers = ages.flatMap((age) => age.split('-'));
+  return `${numbers[0]}–${numbers.at(-1)} yoş`;
 }
 
 function buildStoryCard(storyData, isInitial) {
@@ -136,24 +141,49 @@ export function initStories() {
     selectBtn.setAttribute('aria-controls', storyData.id);
     selectBtn.setAttribute('aria-pressed', String(isFirst));
 
-    const meta = createEl('span', '', storyData.selectorMeta);
+    const meta = createEl('span', '', agesLabel(storyData.ages));
     selectBtn.append(meta, document.createTextNode(storyData.selectorTitle));
 
     selectButtons.push(selectBtn);
     cards.push(buildStoryCard(storyData, isFirst));
   });
 
-  selectButtons.forEach((button) => {
-    button.addEventListener('click', () => {
-      const selectedId = button.getAttribute('aria-controls');
-      cards.forEach((card) => {
-        card.hidden = card.id !== selectedId;
-      });
-      setPressedState(selectButtons, button);
+  function selectStory(button) {
+    const selectedId = button.getAttribute('aria-controls');
+    cards.forEach((card) => {
+      card.hidden = card.id !== selectedId;
     });
+    setPressedState(selectButtons, button);
+  }
+
+  selectButtons.forEach((button) => {
+    button.addEventListener('click', () => selectStory(button));
+  });
+
+  const groups = createEl('div', 'story-groups');
+  groups.setAttribute('role', 'group');
+  groups.setAttribute('aria-label', 'Hikoyalar uçun yoşni tanlang');
+
+  const groupButtons = STORY_GROUPS.map(({ name, ages }) => {
+    const button = createEl('button', 'story-group', name);
+    const groupStories = selectButtons.filter((_, index) => STORIES[index].ages.some((age) => ages.includes(age)));
+    button.type = 'button';
+    button.addEventListener('click', () => {
+      setPressedState(groupButtons, button);
+      // Tugmalar DOM’dan olinmaydi: qayta qöşilsa, matni ikkinçi marta ögirilib ketadi.
+      selectButtons.forEach((item) => {
+        item.hidden = !groupStories.includes(item);
+      });
+      // Şu guruhdagi hikoya oçiq bölsa, u joyida qoladi.
+      selectStory(groupStories.find((item) => item.getAttribute('aria-pressed') === 'true') ?? groupStories[0]);
+    });
+    return button;
   });
 
   storySelector.replaceChildren(...selectButtons);
+  groups.append(...groupButtons);
+  storySelector.before(groups);
+  groupButtons[STORY_GROUPS.findIndex(({ ages }) => ages.includes(STORIES[0].ages[0]))].click();
   storySelector.hidden = false;
   storyCardsRoot.replaceChildren(...cards);
 }
