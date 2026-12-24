@@ -14,7 +14,6 @@ function buildStoryCard(storyData, isInitial) {
   card.id = storyData.id;
   card.hidden = !isInitial;
 
-  const label = createEl('p', 'story-label', storyData.label);
   const progress = createEl('p', 'story-progress');
   progress.setAttribute('aria-live', 'polite');
 
@@ -26,29 +25,25 @@ function buildStoryCard(storyData, isInitial) {
   reflection.setAttribute('aria-live', 'polite');
   reflection.hidden = true;
 
-  const nextButton = createEl('button', 'button button-primary story-next');
+  const nextButton = createEl('button', 'button button-primary story-next', 'Davom etiş');
   nextButton.type = 'button';
   nextButton.hidden = true;
-  nextButton.innerHTML = 'Davom etiş <span class="arrow" aria-hidden="true">→</span>';
 
   const finish = createEl('div', 'story-finish');
   finish.hidden = true;
-  const finishSpeaker = createEl('p', 'story-speaker', 'HIKOYANING YAKUNI');
   const finishTitle = createEl('h3', '', storyData.finish.title);
   finishTitle.tabIndex = -1;
   const finishDialogue = createEl('p', 'story-dialogue', storyData.finish.dialogue);
   const finishActions = createEl('div', 'story-finish-actions');
 
-  const restartButton = createEl('button', 'button button-primary story-restart');
+  const restartButton = createEl('button', 'button button-primary story-restart', 'Qayta boşlaş');
   restartButton.type = 'button';
-  restartButton.innerHTML = 'Qayta boşlaş <span class="arrow" aria-hidden="true">↺</span>';
 
-  const finishLink = createEl('a', 'text-link');
+  const finishLink = createEl('a', 'text-link', storyData.finish.linkText);
   finishLink.href = storyData.finish.linkHref;
-  finishLink.innerHTML = `${storyData.finish.linkText} <span aria-hidden="true">→</span>`;
 
   finishActions.append(restartButton, finishLink);
-  finish.append(finishSpeaker, finishTitle, finishDialogue, finishActions);
+  finish.append(finishTitle, finishDialogue, finishActions);
 
   let currentScene = 0;
 
@@ -119,7 +114,7 @@ function buildStoryCard(storyData, isInitial) {
   });
 
   updateProgress();
-  card.append(label, progress, ...sceneElements, feedback, reflection, nextButton, finish);
+  card.append(progress, ...sceneElements, feedback, reflection, nextButton, finish);
   return card;
 }
 

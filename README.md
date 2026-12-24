@@ -26,7 +26,7 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/navigation.js` — mobil menyuni oçiş va yopişni boşqaradi.
   - `js/modules/quiz.js` — mini-testni `js/data/quiz-data.js` asosida yaratadi va boşqaradi.
   - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi va boşqaradi.
-  - `js/modules/found-game.js` — «Egasi noma’lum xazina» maşqini `js/data/found-game-data.js` asosida boşqaradi.
+  - `js/modules/found-game.js` — «Topilma öyini» maşqini `js/data/found-game-data.js` asosida boşqaradi.
   - `js/modules/print.js` — metodik qöllanma va vaziyat kartoçkalarini çop etişni boşqaradi.
   - `js/modules/settings.js` — «Aa» paneli: alifbo va matn hajmini tanlaş, tanlovni saqlaş.
   - `js/modules/winter.js` — qiş bezagi (qor, çiroqlar, tabrik); `WINTER_END` sanasidan keyin özi yöqoladi.
@@ -42,6 +42,6 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
 ## Maxfiylik va pedagogik yondaşuv
 
 Mini-test va interaktiv maşqlar ball qöymaydi, javoblar serverga yuborilmaydi va
-brauzer xotirasiga yozilmaydi. `Egasi noma’lum xazina` maşqi 3–4, 5–6 va 7–10
+brauzer xotirasiga yozilmaydi. `Topilma öyini` maşqi 3–4, 5–6 va 7–10
 yoş guruhlari uçun alohida murakkablikda beriladi va guruhda pedagog olib
 boradigan uzoq maşğulotning örnini bosmaydi.

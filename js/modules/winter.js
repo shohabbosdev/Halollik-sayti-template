@@ -52,7 +52,7 @@ export function initWinter() {
   if (!isWinter() || !hero || !header) return;
 
   header.append(buildGarland());
-  hero.querySelector('.eyebrow')?.before(
+  hero.querySelector('h1')?.before(
     el('p', 'winter-greeting', 'Yangi yil muborak! Uni yaxşi işlar bilan boşlaylik.')
   );
 

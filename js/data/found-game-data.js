@@ -45,7 +45,7 @@ export const AGE_GROUPS = {
     ]
   },
   '5-6': {
-    note: 'Har bir qadamni birga öqib, bola bilan “Nega?” deb suhbatlaşing. Bu balli test emas.',
+    note: 'Har bir qadamni birga öqib, bola bilan “Nega?” deb suhbatlaşing.',
     stages: [
       {
         name: 'Topilmani payqaş',

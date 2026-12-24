@@ -4,11 +4,10 @@ export const STORIES = [
     ages: ['7-10'],
     selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Topilgan daftar',
-    label: 'MAKTAB YOŞI · TOPILGAN DAFTAR',
     scenes: [
       {
         name: 'Topilma',
-        speaker: 'DILNOZA',
+        speaker: 'Dilnoza',
         title: 'Xonada bir daftar qoldi.',
         dialogue: '“Men daftar topdim. Balki döstimiz uni izlayotgandir. Nima qilamiz?”',
         ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
@@ -28,7 +27,7 @@ export const STORIES = [
       },
       {
         name: 'Egasini izlaş',
-        speaker: 'AZIZ',
+        speaker: 'Aziz',
         title: 'Daftar kimniki ekan?',
         dialogue: 'Döstlar katta odamga aytişdi. Aziz: “Daftar kimniki ekan? Buni qanday bilsak böladi?”',
         ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
@@ -48,7 +47,7 @@ export const STORIES = [
       },
       {
         name: 'Xatoni tan oliş',
-        speaker: 'KAMOL',
+        speaker: 'Kamol',
         title: 'Kamolga yordam beramiz.',
         dialogue: 'Daftar egasi topildi. Kamol daftarni kötarayotib muqovasini tasodifan bukib qöydi. Endi nima qilsa böladi?',
         ariaLabel: 'Uçinçi vaziyat uçun tanlovlar',
@@ -85,11 +84,10 @@ export const STORIES = [
     ages: ['3-4', '5-6'],
     selectorMeta: 'Maktabgaça · kattalar bilan',
     selectorTitle: 'Sevimli öyinçoq',
-    label: 'MAKTABGAÇA · KATTALAR BILAN',
     scenes: [
       {
         name: 'Ruxsat söraş',
-        speaker: 'DILNOZA',
+        speaker: 'Dilnoza',
         title: 'Azizning maşinasi.',
         dialogue: 'Dilnoza Azizning maşinasi bilan öynagisi keldi. Avval nima qilişi mumkin?',
         ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
@@ -109,7 +107,7 @@ export const STORIES = [
       },
       {
         name: 'Tasodifiy xato',
-        speaker: 'AZIZ',
+        speaker: 'Aziz',
         title: 'Maşinaning ğildiragi çiqdi.',
         dialogue: 'Aziz ruxsat berdi. Dilnoza öynayotib maşinani tuşurib yubordi. Ğildiragi çiqdi. Endi nima qilişi mumkin?',
         ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
@@ -146,11 +144,10 @@ export const STORIES = [
     ages: ['7-10'],
     selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Birgalikdagi rasm',
-    label: 'MAKTAB YOŞI · BIRGALIKDAGI RASM',
     scenes: [
       {
         name: 'Birga işlaş',
-        speaker: 'AZIZ',
+        speaker: 'Aziz',
         title: 'Uç döst rasm çizdi.',
         dialogue: 'Dilnoza, Aziz va Kamol birga boğ rasmini çizişdi. Öqituvçi: “Bu rasmni kim çizdi?” deb söradi. Aziz nima deydi?',
         ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
@@ -176,7 +173,7 @@ export const STORIES = [
       },
       {
         name: 'Ismni qöşiş',
-        speaker: 'DILNOZA',
+        speaker: 'Dilnoza',
         title: 'Bir ism unutildi.',
         dialogue: 'Döstlar rasmga ismlarini yozişdi. Dilnoza rasmda Kamolning ismi yöqligini kördi. Nima qilsa böladi?',
         ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
@@ -202,7 +199,7 @@ export const STORIES = [
       },
       {
         name: 'Mehnatni qadrlaş',
-        speaker: 'KAMOL',
+        speaker: 'Kamol',
         title: 'Har kimning hissasi bor.',
         dialogue: 'Uçala ism qöşildi. Kamol: “Boğdagi daraxtlarni Aziz, gullarni Dilnoza, quşlarni esa men çizdim”, dedi. Döstlar nima qilişi mumkin?',
         ariaLabel: 'Uçinçi vaziyat uçun tanlovlar',

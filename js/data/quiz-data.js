@@ -1,6 +1,6 @@
 export const QUIZ_QUESTIONS = [
   {
-    number: '01',
+    number: '1.',
     name: 'question-1',
     legend: 'Döstingizning qalami sizda qolib ketdi. Nima qilasiz?',
     options: [
@@ -23,7 +23,7 @@ export const QUIZ_QUESTIONS = [
     ]
   },
   {
-    number: '02',
+    number: '2.',
     name: 'question-2',
     legend: 'Darsda xato qildingiz. Nima qilasiz?',
     options: [
@@ -46,7 +46,7 @@ export const QUIZ_QUESTIONS = [
     ]
   },
   {
-    number: '03',
+    number: '3.',
     name: 'question-3',
     legend: 'Öyinda bolalar navbat kutmoqda. Sizni navbatsiz oldinga çaqirişdi. Nima qilasiz?',
     options: [
