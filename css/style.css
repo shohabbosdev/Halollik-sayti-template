@@ -93,7 +93,7 @@ h1 span { color: var(--green); }
 .step p { margin-top: 7px; color: #b8cdc0; font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.65; }
 
 .story-section { padding: 105px 0; background: #fff; }
-.story-selector { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
+.story-selector { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px; }
 .story-selector[hidden] { display: none; }
 .story-select { min-width: 0; padding: 15px 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink); cursor: pointer; text-align: left; font-size: calc(14px * var(--matn)); font-weight: 800; line-height: 1.5; }
 .story-select span { display: block; margin-bottom: 3px; color: var(--green); font-size: calc(11px * var(--matn)); font-weight: 800; }

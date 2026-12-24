@@ -420,5 +420,73 @@ export const STORIES = [
       linkText: 'Mini-testga ötiş',
       linkHref: '#test'
     }
+  },
+  {
+    id: 'story-fair-play',
+    selectorMeta: 'Maktabgaça · kattalar bilan',
+    selectorTitle: 'Halol öyin',
+    ages: ['5-6'],
+    scenes: [
+      {
+        name: 'Rostini aytiş',
+        speaker: 'Kamol',
+        title: 'Kamol körib qoldi.',
+        dialogue: 'Döstlar bekinmaçoq öynaşyapti. Kamol közini yumib sanayapti. Birdan közini oçib, Dilnoza qayerga yaşiringanini körib qoldi. Endi nima qiladi?',
+        ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: '“Men körib qoldim. Boşqa joyga yaşirin”, deydi.',
+            continueStory: true,
+            feedback: 'Kamol rostini aytdi. Endi öyin yana qiziq böladi.',
+            reflection: 'Öyinda rostini aytiş oson böladimi?'
+          },
+          {
+            label: 'Öyinni boşidan boşlaşni söraydi.',
+            continueStory: true,
+            feedback: 'Qaytadan boşlasak, hamma uçun teng böladi.',
+            reflection: 'Siz öyinni qaçon qaytadan boşlagansiz?'
+          },
+          {
+            label: 'Indamay borib, Dilnozani darrov topadi.',
+            continueStory: false,
+            feedback: 'Dilnoza yaxşi yaşiringan edi. Kamol körib qolganini u bilmaydi.',
+            reflection: 'Dilnoza buni bilsa, nima deydi?'
+          }
+        ]
+      },
+      {
+        name: 'Birga sanaş',
+        speaker: 'Dilnoza',
+        title: 'Aziz köp yurdi.',
+        dialogue: 'Döstlar stol öyini öynaşyapti. Aziz uç katak yurişi kerak edi, tört katak yurdi. Dilnoza buni kördi. U nima qiladi?',
+        ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: '“Aziz, kel, birga sanaymiz”, deydi.',
+            continueStory: true,
+            feedback: 'Aziz adaşgan bölişi mumkin. Birga sanasak, xatoni topamiz.',
+            reflection: 'Döstingiz adaşsa, unga qanday aytasiz?'
+          },
+          {
+            label: 'Kattadan yordam söraydi.',
+            continueStory: true,
+            feedback: 'Kelişa olmasak, katta odam yordam beradi.',
+            reflection: 'Öyinda sizga kim yordam beradi?'
+          },
+          {
+            label: '“Ğirrom!” deb baqirib, öyinni buzadi.',
+            continueStory: false,
+            feedback: 'Aziz xafa böladi, öyin ham töxtab qoladi. Uning xatosini xotirjam aytsa böladi.',
+            reflection: '“Ğirrom” degan sözni eşitsangiz, sizga qanday böladi?'
+          }
+        ]
+      }
+    ],
+    finish: {
+      title: 'Öyin davom etdi.',
+      dialogue: 'Aziz qayta sanab, öyin toşini joyiga qöydi. Hamma xursand böldi va öyin davom etdi. Halol öynasak, hammaga qiziq böladi.',
+      linkText: 'Maktab öquvçilari uçun mini-test',
+      linkHref: '#test'
+    }
   }
 ];
