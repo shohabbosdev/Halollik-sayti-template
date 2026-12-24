@@ -325,5 +325,100 @@ export const STORIES = [
       linkText: 'Mini-testga ötiş',
       linkHref: '#test'
     }
+  },
+  {
+    id: 'story-promise',
+    selectorMeta: 'Maktab yoşi',
+    selectorTitle: 'Va’dada turiş',
+    ages: ['7-10'],
+    scenes: [
+      {
+        name: 'Va’da beriş',
+        speaker: 'Kamol',
+        title: 'Dilnoza va’da berdi.',
+        dialogue: 'Kamol: “Ertaga ertak kitobingni olib kelasanmi?” deb söradi. Dilnoza: “Olib kelaman”, dedi. Keçqurun va’dasini unutmaslik uçun nima qilsa böladi?',
+        ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: 'Kitobni hoziroq sumkasiga solib qöyadi.',
+            continueStory: true,
+            feedback: 'Va’dani esda tutişning oson yöli — tayyorgarlikni oldindan köriş.',
+            reflection: 'Siz muhim işni unutmaslik uçun nima qilasiz?'
+          },
+          {
+            label: 'Onasidan eslatib qöyişni söraydi.',
+            continueStory: true,
+            feedback: 'Yaqinlarimizdan yordam sörasak, va’damizni bajariş osonlaşadi.',
+            reflection: 'Sizga kim eslatib turişi mumkin?'
+          },
+          {
+            label: '“Ertalab eslarman”, deb öynayveradi.',
+            continueStory: false,
+            feedback: 'Ertalab şoşib, kitobni unutib qöyişi mumkin. Kamol esa uni kutadi.',
+            reflection: 'Sizga berilgan va’da unutilsa, özingizni qanday his qilasiz?'
+          }
+        ]
+      },
+      {
+        name: 'Rostini aytiş',
+        speaker: 'Dilnoza',
+        title: 'Kitob uyda qoldi.',
+        dialogue: 'Ertalab ukasi kitobni körib, uni öqib berişni söradi. Şoşilinçda kitob uyda qoldi. Dilnoza Kamolga nima deydi?',
+        ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: '“Keçir, kitob uyda qoldi. Ertaga albatta olib kelaman”, deydi.',
+            continueStory: true,
+            feedback: 'Dilnoza keçirim söradi va kitobni qaçon olib kelişini aytdi. Endi Kamol nima bölganini biladi.',
+            reflection: 'Keçirim söraganda yana nima deyiş mumkin?'
+          },
+          {
+            label: 'Nima bölganini aytib, Kamol bilan birga yeçim izlaydi.',
+            continueStory: true,
+            feedback: 'Ular bugun boşqa kitob öqişi mumkin. Rostini aytsak, birga yeçim topiş oson.',
+            reflection: 'Siz qanday yeçim taklif qilardingiz?'
+          },
+          {
+            label: 'Kamolga körinmaslikka harakat qiladi.',
+            continueStory: false,
+            feedback: 'Kamol kitobni kutib, xafa bölişi mumkin. U nima bölganini bilmaydi.',
+            reflection: 'Dilnozaga gap boşlaşda nima yordam beradi?'
+          }
+        ]
+      },
+      {
+        name: 'Öylab va’da beriş',
+        speaker: 'Aziz',
+        title: 'Yana bir va’da.',
+        dialogue: 'Aziz: “Menga velosipedingni bir haftaga berib turasanmi?” deb söradi. Dilnoza uydagilar rozi bölişini bilmaydi. Nima deb javob beradi?',
+        ariaLabel: 'Uçinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: '“Avval uydagilardan sörayman, keyin aytaman”, deydi.',
+            continueStory: true,
+            feedback: 'Va’da berişdan oldin uni bajara olişimizni bilib olamiz.',
+            reflection: 'Qaysi narsalar uçun kattalardan ruxsat söraysiz?'
+          },
+          {
+            label: '“Keçir, uni bera olmayman”, deydi.',
+            continueStory: true,
+            feedback: '“Yöq” deyiş ham mumkin. Bajarib bölmaydigan va’dadan köra oçiq javob yaxşi.',
+            reflection: '“Yöq” degan gapni qanday muloyim aytiş mumkin?'
+          },
+          {
+            label: 'Öylab körmay, “Ha, beraman”, deydi.',
+            continueStory: false,
+            feedback: 'Uydagilar rozi bölmasa, Dilnoza va’dasini bajara olmaydi. Aziz esa umid qilib yuradi.',
+            reflection: 'Va’da berişdan oldin nimani öylab köriş kerak?'
+          }
+        ]
+      }
+    ],
+    finish: {
+      title: 'Kitob Kamolga yetib bordi.',
+      dialogue: 'Ertasi kuni Dilnoza kitobni olib keldi va Kamol bilan birga öqişdi. Va’da berişdan oldin öylab köramiz. Bajara olmasak, vaqtida aytamiz.',
+      linkText: 'Mini-testga ötiş',
+      linkHref: '#test'
+    }
   }
 ];

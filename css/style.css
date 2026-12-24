@@ -93,7 +93,7 @@ h1 span { color: var(--green); }
 .step p { margin-top: 7px; color: #b8cdc0; font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.65; }
 
 .story-section { padding: 105px 0; background: #fff; }
-.story-selector { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+.story-selector { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
 .story-selector[hidden] { display: none; }
 .story-select { min-width: 0; padding: 15px 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--cream); color: var(--ink); cursor: pointer; text-align: left; font-size: calc(14px * var(--matn)); font-weight: 800; line-height: 1.5; }
 .story-select span { display: block; margin-bottom: 3px; color: var(--green); font-size: calc(11px * var(--matn)); font-weight: 800; }
@@ -190,6 +190,7 @@ h1 span { color: var(--green); }
 .cards-age:hover, .cards-age[aria-pressed="true"] { border-color: var(--accent-soft-border); background: var(--accent-soft); }
 .cards-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .cards-print { min-width: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; color: var(--ink); cursor: pointer; font-size: calc(15px * var(--matn)); }
+.cards-print:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .cards-print:hover { border-color: var(--green); }
 .cards-print strong, .cards-print small { display: block; }
 .cards-print small { margin-top: 4px; color: var(--muted); font-size: calc(12px * var(--matn)); }
@@ -305,6 +306,7 @@ footer { border-top: 1px solid var(--line); }
   .cards { grid-template-columns: 1fr; }
   .impact-inner { grid-template-columns: 1fr; gap: 45px; }
   .story-selector { grid-template-columns: 1fr 1fr; }
+  .story-select:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .story-layout { grid-template-columns: 1fr; }
   .story-visual { min-height: 350px; }
   .found-game-photo { height: 150px; }
