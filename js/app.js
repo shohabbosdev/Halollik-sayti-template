@@ -7,6 +7,7 @@ import { initPrint } from './modules/print.js';
 import { initAlphabet } from './modules/alphabet.js';
 import { initSettings } from './modules/settings.js';
 import { initWinter } from './modules/winter.js';
+import { initAnalytics } from './modules/analytics.js';
 
 initThemeToggle();
 initNavigation();
@@ -17,6 +18,7 @@ initPrint();
 initSettings();
 initWinter();
 initAlphabet();
+initAnalytics();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

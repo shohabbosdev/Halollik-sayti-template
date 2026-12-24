@@ -1,4 +1,4 @@
-const CACHE_NAME = 'halollik-v13';
+const CACHE_NAME = 'halollik-v14';
 const ASSETS = [
   '/',
   '/manifest.webmanifest',
@@ -21,6 +21,7 @@ const ASSETS = [
   '/js/modules/alphabet.js',
   '/js/modules/settings.js',
   '/js/modules/winter.js',
+  '/js/modules/analytics.js',
   '/js/error-page.js',
   '/assets/favicon.svg',
   '/assets/fonts/manrope-latin.woff2',
@@ -85,7 +86,8 @@ async function networkFirst(event) {
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  if (url.origin !== self.location.origin) return;
+  // Hisoblagiç skripti keşlanmaydi.
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/_vercel/')) return;
 
   event.respondWith(url.pathname.startsWith('/assets/') ? cacheFirst(event) : networkFirst(event));
 });

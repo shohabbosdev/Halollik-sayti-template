@@ -32,6 +32,7 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/print.js` — metodik qöllanma va vaziyat kartoçkalarini çop etişni boşqaradi.
   - `js/modules/settings.js` — «Aa» paneli: alifbo va matn hajmini tanlaş, tanlovni saqlaş.
   - `js/modules/winter.js` — qiş bezagi (qor, çiroqlar, tabrik); `WINTER_END` sanasidan keyin özi yöqoladi.
+  - `js/modules/analytics.js` — Vercel Web Analytics hisoblagiçini faqat jonli saytda yuklaydi.
   - `js/modules/alphabet.js` — sahifadagi barça matnlarni tanlangan alifboga ötkazadi.
   - `js/utils/transliterate.js` — yangi alifbodan amaldagi lotin va kirillga ögiriş qoidalari.
   - `js/utils/cards.js` — saytdagi vaziyatlardan yoş guruhi va mavzu böyiça çop etiladigan kartoçkalar yiğadi (hikoyaning yoşi `ages` maydonida).
@@ -47,3 +48,6 @@ Mini-test va interaktiv maşqlar ball qöymaydi, javoblar serverga yuborilmaydi 
 brauzer xotirasiga yozilmaydi. `Topilma öyini` maşqi 3–4, 5–6 va 7–10
 yoş guruhlari uçun alohida murakkablikda beriladi va guruhda pedagog olib
 boradigan uzoq maşğulotning örnini bosmaydi.
+
+Taşriflar Vercel Web Analytics bilan sanaladi: cookie işlatilmaydi, sahifa manzili,
+havola manbasi, qurilma va brauzer turi hamda taxminiy joylaşuv (davlat, şahar) yoziladi.
