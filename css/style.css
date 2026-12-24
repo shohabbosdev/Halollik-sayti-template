@@ -337,7 +337,9 @@ footer { border-top: 1px solid var(--line); }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
 @media print {
-  body { background: #fff; color: #000; }
+  :root { color-scheme: light; }
+  *, *::before, *::after { background: transparent !important; color: #000 !important; box-shadow: none !important; }
+  .print-guide main > :not(.guide-section) { display: none; }
   .site-header, .hero-art, .hero-actions, .story-visual, .story-selector, .story-next, .story-restart, .found-game-visual, .game-age-selector, .game-start, .game-next, .game-restart, .quiz-actions, .guide-actions, .closing, footer { display: none !important; }
   .principles, .impact, .story-section, .found-game-section, .quiz-section, .faq-section, .guide-section { padding: 24px 0; background: #fff !important; color: #000 !important; }
   .impact *, .card p, .guide-card p, .story-dialogue, .game-prompt { color: #222 !important; }

@@ -8,9 +8,9 @@ export const AGE_GROUPS = {
         prompt: 'Sayr maydonçasida ismi yöq xaltaça yotibdi. Nima qilamiz?',
         choices: [
           {
-            label: 'Tarbiyaçiga aytamiz, xaltaçani açmaymiz.',
+            label: 'Tarbiyaçiga aytamiz, xaltaçani oçmaymiz.',
             safe: true,
-            action: 'Xaltaçani açmay, tarbiyaçiga aytdik.',
+            action: 'Xaltaçani oçmay, tarbiyaçiga aytdik.',
             feedback: 'Tarbiyaçi xaltaçani egasiga qaytarişga yordam bera oladi.',
             reflection: 'Katta odamga xaltaça haqida nima deymiz?'
           },
@@ -37,7 +37,7 @@ export const AGE_GROUPS = {
           {
             label: 'Xaltaçani notaniş kişiga beramiz.',
             safe: false,
-            feedback: 'Avval xaltaça kimniki ekanini işonçli katta odam aniqlashi kerak.',
+            feedback: 'Avval xaltaça kimniki ekanini işonçli katta odam aniqlaşi kerak.',
             reflection: 'Egasini tekşirişda kim yordam beradi?'
           }
         ]
@@ -50,12 +50,12 @@ export const AGE_GROUPS = {
       {
         name: 'Topilmani payqaş',
         title: 'Ismi yöq xaltaça topildi.',
-        prompt: 'Mubina, Umar va Alihan sayr maydonçasida xaltaça topişdi. Ism körinmaydi. Ular nima qilişi mumkin?',
+        prompt: 'Dilnoza, Aziz va Kamol sayr maydonçasida xaltaça topişdi. Ism körinmaydi. Ular nima qilişi mumkin?',
         choices: [
           {
-            label: 'Xaltaçani açmay, pedagogga xabar beramiz.',
+            label: 'Xaltaçani oçmay, pedagogga xabar beramiz.',
             safe: true,
-            action: 'Xaltaça açilmasdan pedagogga xabar berildi.',
+            action: 'Xaltaça oçilmasdan pedagogga xabar berildi.',
             feedback: 'Pedagog topilmani xavfsiz saqlab, egasini topişga yordam beradi.',
             reflection: 'Nega topilgan buyumni kattaga aytiş kerak?'
           },
@@ -67,9 +67,9 @@ export const AGE_GROUPS = {
             reflection: 'Xavfsiz joy qanday bölişi kerak?'
           },
           {
-            label: 'Içida nima borligini köriş uçun açamiz.',
+            label: 'Içida nima borligini köriş uçun oçamiz.',
             safe: false,
-            feedback: 'Xaltaça boşqa kişiniki bölişi mumkin. Uni açmasdan egasini topiş yölini tanlaylik.',
+            feedback: 'Xaltaça boşqa kişiniki bölişi mumkin. Uni oçmasdan egasini topiş yölini tanlaylik.',
             reflection: 'Xaltaçani kim tekşirişi kerak?'
           }
         ]
@@ -83,7 +83,7 @@ export const AGE_GROUPS = {
             label: 'Qayerdan topilganini pedagogga aytamiz.',
             safe: true,
             action: 'Topilgan joy pedagogga aytildi.',
-            feedback: 'Topilgan joy va vaqt egasini aniqlashga yordam berişi mumkin.',
+            feedback: 'Topilgan joy va vaqt egasini aniqlaşga yordam berişi mumkin.',
             reflection: 'Yana qaysi umumiy ma’lumot yordam beradi?'
           },
           {
@@ -102,7 +102,7 @@ export const AGE_GROUPS = {
         ]
       },
       {
-        name: 'Egasini aniqlash',
+        name: 'Egasini aniqlaş',
         title: 'Kimniki ekanini biliş.',
         prompt: 'Bir kişi xaltaça öziniki ekanini aytdi. Pedagog nima qilsa böladi?',
         choices: [
@@ -116,7 +116,7 @@ export const AGE_GROUPS = {
           {
             label: 'Avval pedagogdan yordam söraymiz.',
             safe: true,
-            action: 'Egasini aniqlashda pedagog yordam berdi.',
+            action: 'Egasini aniqlaşda pedagog yordam berdi.',
             feedback: 'Pedagog egasini aniqlab, xaltaçani xavfsiz qaytaradi.',
             reflection: 'Buyumni topşirişdan oldin nimani tekşiriş kerak?'
           },
@@ -136,10 +136,10 @@ export const AGE_GROUPS = {
       {
         name: 'Topilmani payqaş',
         title: 'Egasining ismi yöq.',
-        prompt: 'Mubina, Umar va Alihan yölak çetida xaltaça topdi. Egasini bilişmaydi. Dastlabki xavfsiz qadam qaysi?',
+        prompt: 'Dilnoza, Aziz va Kamol yölak çetida xaltaça topdi. Egasini bilişmaydi. Dastlabki xavfsiz qadam qaysi?',
         choices: [
           {
-            label: 'Xaltaçani açmay, mas’ul pedagogga xabar beramiz.',
+            label: 'Xaltaçani oçmay, mas’ul pedagogga xabar beramiz.',
             safe: true,
             action: 'Topilma oçilmasdan mas’ul pedagogga xabar berildi.',
             feedback: 'Mas’ul kattaga xabar beriş topilmani xavfsiz boşqarişni boşlaydi.',
@@ -149,7 +149,7 @@ export const AGE_GROUPS = {
             label: 'Içidagi buyumlarni çiqarib, egasini taxmin qilamiz.',
             safe: false,
             feedback: 'Xaltaçani oçiş buyumga yoki egasining şaxsiyligiga zarar yetkazişi mumkin.',
-            reflection: 'Egasini aniqlashni kim xavfsiz taşkil qila oladi?'
+            reflection: 'Egasini aniqlaşni kim xavfsiz taşkil qila oladi?'
           }
         ]
       },
@@ -195,7 +195,7 @@ export const AGE_GROUPS = {
           {
             label: 'Buyumning içidagini avval hammaga aytib beradi.',
             safe: false,
-            feedback: 'Içidagi narsalarni oşkor qiliş haqiqiy egani aniqlashni qiyinlaştirishi mumkin.',
+            feedback: 'Içidagi narsalarni oşkor qiliş haqiqiy egani aniqlaşni qiyinlaştirişi mumkin.',
             reflection: 'Tekşiruvni qanday qilib xususiy ötkaziş mumkin?'
           }
         ]

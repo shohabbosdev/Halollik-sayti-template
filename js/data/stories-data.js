@@ -36,7 +36,7 @@ export const STORIES = [
             label: 'Döstlarimizdan yoki öqituvçidan söraymiz.',
             continueStory: true,
             feedback: 'Söraş — taxmin qilişdan yaxşi. Döstlardan yoki katta odamdan aniqlab köriş mumkin.',
-            reflection: 'Daftar egasini aniqlashning yana qanday yöllari bor?'
+            reflection: 'Daftar egasini aniqlaşning yana qanday yöllari bor?'
           },
           {
             label: 'Söramasdan, bir döstimizniki deymiz.',

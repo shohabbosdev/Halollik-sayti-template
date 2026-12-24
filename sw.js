@@ -1,8 +1,6 @@
-const CACHE_NAME = 'halollik-v1';
+const CACHE_NAME = 'halollik-v2';
 const ASSETS = [
   '/',
-  '/index.html',
-  '/404.html',
   '/manifest.webmanifest',
   '/css/style.css',
   '/js/theme.js',
@@ -18,46 +16,63 @@ const ASSETS = [
   '/js/modules/found-game.js',
   '/js/modules/print.js',
   '/assets/favicon.svg',
+  '/assets/icon-192.png',
   '/assets/qahramonlar.webp',
-  '/assets/qahramonlar.jpg',
-  '/assets/xazina-muhokama.webp',
-  '/assets/xazina-muhokama.jpg'
+  '/assets/xazina-muhokama.webp'
 ];
 
 self.addEventListener('install', (event) => {
+  // `reload` — eski HTTP keşdagi nusxalar yangi keşga tuşib qolmasligi uçun.
+  const requests = ASSETS.map((url) => new Request(url, { cache: 'reload' }));
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS))
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(requests))
+      .then(() => self.skipWaiting())
   );
-  self.skipWaiting();
 });
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key)))
-    )
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
+
+async function saveToCache(request, response) {
+  if (response.status !== 200 || response.redirected) return;
+  const cache = await caches.open(CACHE_NAME);
+  await cache.put(request, response);
+}
+
+// Rasmlar: avval keş, bölmasa tarmoq.
+async function cacheFirst(event) {
+  const cached = await caches.match(event.request);
+  if (cached) return cached;
+  const response = await fetch(event.request);
+  event.waitUntil(saveToCache(event.request, response.clone()));
+  return response;
+}
+
+// HTML, CSS va JS: avval tarmoq (doim yangi versiya), oflaynda keş.
+async function networkFirst(event) {
+  const { request } = event;
+  try {
+    const response = await fetch(request, { cache: 'no-cache' });
+    event.waitUntil(saveToCache(request, response.clone()));
+    return response;
+  } catch (error) {
+    const cached = await caches.match(request)
+      ?? (request.mode === 'navigate' ? await caches.match('/') : undefined);
+    if (cached) return cached;
+    throw error;
+  }
+}
 
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const networkFetch = fetch(event.request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          }
-          return response;
-        })
-        .catch(() => cached);
-
-      return cached || networkFetch;
-    })
-  );
+  event.respondWith(url.pathname.startsWith('/assets/') ? cacheFirst(event) : networkFirst(event));
 });

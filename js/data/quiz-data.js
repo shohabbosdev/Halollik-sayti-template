@@ -31,7 +31,7 @@ export const QUIZ_QUESTIONS = [
         value: 'hide',
         required: true,
         label: 'Xatoni yaşiraman.',
-        feedback: 'Xatoni yaşiriş uni tuzatişni qiyinlaştirishi mumkin. İşonçli kattaga aytib, yordam söraş mumkin.'
+        feedback: 'Xatoni yaşiriş uni tuzatişni qiyinlaştirişi mumkin. Işonçli kattaga aytib, yordam söraş mumkin.'
       },
       {
         value: 'explain',
@@ -58,8 +58,8 @@ export const QUIZ_QUESTIONS = [
       },
       {
         value: 'clarify',
-        label: 'Navbat qayerdanligini aniqlashtiraman.',
-        feedback: 'Navbat qayerdanligini bilmasangiz, kattadan yoki navbat kutayotganlardan aniqlashtiriş mumkin.'
+        label: 'Navbat qayerdanligini aniqlaştiraman.',
+        feedback: 'Navbat qayerdanligini bilmasangiz, kattadan yoki navbat kutayotganlardan aniqlaştiriş mumkin.'
       },
       {
         value: 'skip',

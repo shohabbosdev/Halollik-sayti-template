@@ -22,4 +22,10 @@ export function initNavigation() {
       setMenuOpen(false);
     }
   });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || menuButton.getAttribute('aria-expanded') !== 'true') return;
+    setMenuOpen(false);
+    menuButton.focus();
+  });
 }

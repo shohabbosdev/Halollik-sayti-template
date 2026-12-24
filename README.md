@@ -24,7 +24,7 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/utils/dom.js` — umumiy DOM va qulaylik (A11y) yordamçi funksiyalari.
 - `manifest.webmanifest`, `sw.js` — PWA va offline kešlaş qöllab-quvvatlaşi.
 - `vercel.json`, `robots.txt`, `sitemap.xml` — Vercel xavfsizlik/keşlaş sozlamalari va SEO fayllari.
-- `assets/` — WebP/JPEG rasmlar va SVG favicon.
+- `assets/` — WebP/JPEG rasmlar, SVG favicon va PWA uçun PNG ikonkalar.
 
 ## Maxfiylik va pedagogik yondaşuv
 

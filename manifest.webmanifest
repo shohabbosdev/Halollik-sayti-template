@@ -1,5 +1,5 @@
 {
-  "name": "Halollik — İşonç özimizdan boşlanadi",
+  "name": "Halollik — Işonç özimizdan boşlanadi",
   "short_name": "Halollik",
   "description": "Halollik, adolat va işonç haqida bolalar va kattalar uçun interaktiv ta’limiy platforma.",
   "start_url": "/",
@@ -12,6 +12,22 @@
       "src": "/assets/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
