@@ -8,7 +8,7 @@ export const QUIZ_QUESTIONS = [
         value: 'keep',
         required: true,
         label: 'Qalamni özimda olib qolaman.',
-        feedback: 'Qalam döstingizniki. Unga aytiş yoki qalamni işonçli kattaga beriş orqali qaytarişga yordam bera olasiz.'
+        feedback: 'Qalam döstingizniki. Öziga aytib yoki qalamni işonçli kattaga berib, egasiga qaytarişga yordam bera olasiz.'
       },
       {
         value: 'return',
@@ -54,12 +54,12 @@ export const QUIZ_QUESTIONS = [
         value: 'wait',
         required: true,
         label: 'Rahmat aytib, navbatimni kutaman.',
-        feedback: 'Navbatni kutiş boşqa bolalarga ham imkon berişga yordam beradi.'
+        feedback: 'Navbat kutiş boşqa bolalarga ham öynaş imkonini beradi.'
       },
       {
         value: 'clarify',
-        label: 'Navbat qayerdanligini aniqlaştiraman.',
-        feedback: 'Navbat qayerdanligini bilmasangiz, kattadan yoki navbat kutayotganlardan aniqlaştiriş mumkin.'
+        label: 'Navbat qayerdan boşlanişini sörayman.',
+        feedback: 'Navbat qayerdan boşlanişini bilmasangiz, kattadan yoki navbatda turganlardan söraş mumkin.'
       },
       {
         value: 'skip',

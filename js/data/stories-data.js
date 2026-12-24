@@ -89,7 +89,7 @@ export const STORIES = [
         name: 'Ruxsat söraş',
         speaker: 'Dilnoza',
         title: 'Azizning maşinasi.',
-        dialogue: 'Dilnoza Azizning maşinasi bilan öynagisi keldi. Avval nima qilişi mumkin?',
+        dialogue: 'Dilnoza Azizning maşinasi bilan öynamoqçi. Avval nima qilişi mumkin?',
         ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
         choices: [
           {
@@ -109,7 +109,7 @@ export const STORIES = [
         name: 'Tasodifiy xato',
         speaker: 'Aziz',
         title: 'Maşinaning ğildiragi çiqdi.',
-        dialogue: 'Aziz ruxsat berdi. Dilnoza öynayotib maşinani tuşurib yubordi. Ğildiragi çiqdi. Endi nima qilişi mumkin?',
+        dialogue: 'Aziz ruxsat berdi. Dilnoza öynab turib maşinani tuşirib yubordi. Ğildiragi çiqdi. Endi nima qilişi mumkin?',
         ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
         choices: [
           {

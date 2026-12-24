@@ -1,6 +1,6 @@
 export const AGE_GROUPS = {
   '3-4': {
-    note: 'Katta odam matnni öqib bersin. Bola söz bilan, işora yoki tanlov tugmasi orqali javob berişi mumkin.',
+    note: 'Katta odam matnni öqib bersin. Bola söz, işora yoki tanlov tugmasi orqali javob berişi mumkin.',
     stages: [
       {
         name: 'Topilmani payqaş',
@@ -25,7 +25,7 @@ export const AGE_GROUPS = {
       {
         name: 'Xavfsiz saqlaş',
         title: 'Xaltaça xavfsiz joyda.',
-        prompt: 'Tarbiyaçi xaltaçani belgilangan joyga qöydi. Egasini kim topişga yordam beradi?',
+        prompt: 'Tarbiyaçi xaltaçani belgilangan joyga qöydi. Egasini topişga kim yordam beradi?',
         choices: [
           {
             label: 'Tarbiyaçi egasini topib, xaltaçani qaytaradi.',
@@ -77,7 +77,7 @@ export const AGE_GROUPS = {
       {
         name: 'Xavfsiz saqlaş',
         title: 'Topilmani ehtiyot qiliş.',
-        prompt: 'Pedagog xaltaçani oldi. U egasini topişga yordam beradigan ma’lumotni bolalar bilan qanday paylaşadi?',
+        prompt: 'Pedagog xaltaçani oldi. Egasini topişga nima yordam beradi?',
         choices: [
           {
             label: 'Qayerdan topilganini pedagogga aytamiz.',
@@ -96,7 +96,7 @@ export const AGE_GROUPS = {
           {
             label: 'Xaltaçaning suratini hammaga yuboramiz.',
             safe: false,
-            feedback: 'Suratni hammaga yuboriş kerak bölmasligi mumkin. Avval pedagog bilan gaplaşaylik.',
+            feedback: 'Suratni hammaga yuboriş şart emas. Avval pedagog bilan gaplaşaylik.',
             reflection: 'Topilma haqida kimga xabar beriş xavfsizroq?'
           }
         ]
@@ -110,7 +110,7 @@ export const AGE_GROUPS = {
             label: 'Pedagog egasidan xaltaçaning umumiy belgisini söraydi.',
             safe: true,
             action: 'Pedagog egasini alohida tekşirib aniqladi.',
-            feedback: 'Mas’ul katta odam egasini xususiy tarzda tekşirib, buyumni unga topşiradi.',
+            feedback: 'Mas’ul katta odam egasini alohida tekşirib, buyumni unga topşiradi.',
             reflection: 'Nega belgilarni hammaga aytib bermaymiz?'
           },
           {
@@ -136,13 +136,13 @@ export const AGE_GROUPS = {
       {
         name: 'Topilmani payqaş',
         title: 'Egasining ismi yöq.',
-        prompt: 'Dilnoza, Aziz va Kamol yölak çetida xaltaça topdi. Egasini bilişmaydi. Dastlabki xavfsiz qadam qaysi?',
+        prompt: 'Dilnoza, Aziz va Kamol yölak çetida xaltaça topdi. Egasi kimligini bilişmaydi. Dastlabki xavfsiz qadam qaysi?',
         choices: [
           {
             label: 'Xaltaçani oçmay, mas’ul pedagogga xabar beramiz.',
             safe: true,
             action: 'Topilma oçilmasdan mas’ul pedagogga xabar berildi.',
-            feedback: 'Mas’ul kattaga xabar beriş topilmani xavfsiz boşqarişni boşlaydi.',
+            feedback: 'Mas’ul kattaga xabar berilsa, topilma xavfsiz qölda böladi.',
             reflection: 'Agar pedagog darhol yoningizda bölmasa, nima qilasiz?'
           },
           {
@@ -173,7 +173,7 @@ export const AGE_GROUPS = {
             reflection: 'Muassasada bunday buyumlar uçun qanday tartib bölişi kerak?'
           },
           {
-            label: 'Xaltaça va egasini ijtimoiy tarmoqda e’lon qilamiz.',
+            label: 'Xaltaça va uning egasi haqida ijtimoiy tarmoqda e’lon beramiz.',
             safe: false,
             feedback: 'Ommaviy e’lon şaxsiy ma’lumotni oşkor qilişi mumkin. Muassasa tartibidan foydalanaylik.',
             reflection: 'Egasini topişda qaysi ma’lumotni ommaga çiqarmaslik kerak?'
@@ -189,14 +189,14 @@ export const AGE_GROUPS = {
             label: 'Egasidan buyumning umumiy belgilarini alohida söraydi.',
             safe: true,
             action: 'Mas’ul katta egasini umumiy belgilar orqali alohida tekşirdi.',
-            feedback: 'Oldindan oşkor qilinmagan belgilarni egasidan söraş taxminni tekşirişga yordam beradi.',
+            feedback: 'Buyumning oldin aytilmagan belgilarini söraş egasini aniqlaşga yordam beradi.',
             reflection: 'Qaysi belgilarni ommaga aytmaslik kerak?'
           },
           {
             label: 'Buyumning içidagini avval hammaga aytib beradi.',
             safe: false,
             feedback: 'Içidagi narsalarni oşkor qiliş haqiqiy egani aniqlaşni qiyinlaştirişi mumkin.',
-            reflection: 'Tekşiruvni qanday qilib xususiy ötkaziş mumkin?'
+            reflection: 'Tekşiruvni qanday qilib alohida ötkazsa böladi?'
           }
         ]
       },
@@ -213,7 +213,7 @@ export const AGE_GROUPS = {
             reflection: 'Topşirilganini qayd etiş nima uçun foydali?'
           },
           {
-            label: 'Buyumni egasiman degan birinçi kişiga beramiz.',
+            label: 'Buyumni “egasiman” degan birinçi kişiga beramiz.',
             safe: false,
             feedback: 'Faqat aytganiga qarab topşiriş yetarli emas. Egasini mas’ul katta tekşiradi.',
             reflection: 'Buyumni topşirişdan oldin kim tekşiradi?'
