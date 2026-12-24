@@ -1,4 +1,4 @@
-const CACHE_NAME = 'halollik-v3';
+const CACHE_NAME = 'halollik-v4';
 const ASSETS = [
   '/',
   '/manifest.webmanifest',
@@ -7,6 +7,7 @@ const ASSETS = [
   '/js/app.js',
   '/js/utils/dom.js',
   '/js/utils/transliterate.js',
+  '/js/utils/cards.js',
   '/js/data/stories-data.js',
   '/js/data/found-game-data.js',
   '/js/data/quiz-data.js',
@@ -18,6 +19,7 @@ const ASSETS = [
   '/js/modules/print.js',
   '/js/modules/alphabet.js',
   '/js/modules/settings.js',
+  '/js/modules/winter.js',
   '/js/error-page.js',
   '/assets/favicon.svg',
   '/assets/fonts/manrope-latin.woff2',

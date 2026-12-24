@@ -6,6 +6,7 @@ import { initFoundGame } from './modules/found-game.js';
 import { initPrint } from './modules/print.js';
 import { initAlphabet } from './modules/alphabet.js';
 import { initSettings } from './modules/settings.js';
+import { initWinter } from './modules/winter.js';
 
 initThemeToggle();
 initNavigation();
@@ -14,6 +15,7 @@ initStories();
 initFoundGame();
 initPrint();
 initSettings();
+initWinter();
 initAlphabet();
 
 if ('serviceWorker' in navigator) {

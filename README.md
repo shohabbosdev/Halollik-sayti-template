@@ -27,10 +27,12 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/quiz.js` — mini-testni `js/data/quiz-data.js` asosida yaratadi va boşqaradi.
   - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi va boşqaradi.
   - `js/modules/found-game.js` — «Egasi noma’lum xazina» maşqini `js/data/found-game-data.js` asosida boşqaradi.
-  - `js/modules/print.js` — metodik qöllanmani çop etiş / PDF saqlaş tugmasini boşqaradi.
+  - `js/modules/print.js` — metodik qöllanma va vaziyat kartoçkalarini çop etişni boşqaradi.
   - `js/modules/settings.js` — «Aa» paneli: alifbo va matn hajmini tanlaş, tanlovni saqlaş.
+  - `js/modules/winter.js` — qiş bezagi (qor, çiroqlar, tabrik); `WINTER_END` sanasidan keyin özi yöqoladi.
   - `js/modules/alphabet.js` — sahifadagi barça matnlarni tanlangan alifboga ötkazadi.
   - `js/utils/transliterate.js` — yangi alifbodan amaldagi lotin va kirillga ögiriş qoidalari.
+  - `js/utils/cards.js` — saytdagi vaziyatlardan yoş guruhi böyiça çop etiladigan kartoçkalar yiğadi (hikoyaning yoşi `ages` maydonida).
   - `js/utils/dom.js` — umumiy DOM va qulaylik (A11y) yordamçi funksiyalari.
 - `manifest.webmanifest`, `sw.js` — PWA va offline kešlaş qöllab-quvvatlaşi.
 - `vercel.json`, `robots.txt`, `sitemap.xml` — Vercel xavfsizlik/keşlaş sozlamalari va SEO fayllari.

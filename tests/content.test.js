@@ -4,6 +4,8 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { STORIES } from '../js/data/stories-data.js';
 import { QUIZ_QUESTIONS } from '../js/data/quiz-data.js';
 import { AGE_GROUPS } from '../js/data/found-game-data.js';
+import { cardsForAge } from '../js/utils/cards.js';
+import { isWinter } from '../js/modules/winter.js';
 
 const root = new URL('../', import.meta.url);
 const read = (path) => readFileSync(new URL(path, root), 'utf8');
@@ -33,6 +35,22 @@ test('öyinning har bir bosqiçida xavfsiz tanlov va yakun uçun matn bor', () =
       assert.ok(stage.choices.every((choice) => choice.feedback && choice.reflection), `${age}: ${stage.name}`);
     }
   }
+});
+
+test('kartoçkalar har yoş uçun töliq va töğri javob doim bir harfda emas', () => {
+  for (const age of Object.keys(AGE_GROUPS)) {
+    const cards = cardsForAge(age);
+    assert.ok(cards.length >= 4, age);
+    assert.ok(cards.every((card) => card.title && card.text && card.question && card.choices.every((c) => c.letter && c.feedback)), age);
+    const firstRecommended = cards.map((card) => card.choices.findIndex((choice) => choice.recommended)).filter((i) => i >= 0);
+    assert.ok(new Set(firstRecommended).size > 1, age);
+  }
+  assert.ok(STORIES.every((story) => story.ages.every((age) => age in AGE_GROUPS)));
+});
+
+test('qiş bezagi yanvar oxirida tugaydi', () => {
+  assert.equal(isWinter(new Date(2027, 0, 31, 23, 59)), true);
+  assert.equal(isWinter(new Date(2027, 1, 1)), false);
 });
 
 test('testdagi har bir javobning izohi bor', () => {

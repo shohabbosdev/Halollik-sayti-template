@@ -1,6 +1,7 @@
 export const STORIES = [
   {
     id: 'story',
+    ages: ['7-10'],
     selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Topilgan daftar',
     label: 'MAKTAB YOŞI · TOPILGAN DAFTAR',
@@ -81,6 +82,7 @@ export const STORIES = [
   },
   {
     id: 'story-toy',
+    ages: ['3-4', '5-6'],
     selectorMeta: 'Maktabgaça · kattalar bilan',
     selectorTitle: 'Sevimli öyinçoq',
     label: 'MAKTABGAÇA · KATTALAR BILAN',
@@ -141,6 +143,7 @@ export const STORIES = [
   },
   {
     id: 'story-team',
+    ages: ['7-10'],
     selectorMeta: 'Maktab yoşi',
     selectorTitle: 'Birgalikdagi rasm',
     label: 'MAKTAB YOŞI · BIRGALIKDAGI RASM',
