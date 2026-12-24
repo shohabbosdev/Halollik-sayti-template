@@ -230,5 +230,100 @@ export const STORIES = [
       linkText: 'Mini-testga ötiş',
       linkHref: '#test'
     }
+  },
+  {
+    id: 'story-change',
+    selectorMeta: 'Maktab yoşi',
+    selectorTitle: 'Ortiqça qaytim',
+    ages: ['7-10'],
+    scenes: [
+      {
+        name: 'Qaytim',
+        speaker: 'Kamol',
+        title: 'Kamolga köp qaytim berildi.',
+        dialogue: 'Kamol dökondan non va sut oldi. Taşqariga çiqib, qaytimni sanadi: beş ming söm ortiqça ekan. Endi nima qilsa böladi?',
+        ariaLabel: 'Birinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: 'Dökonga qaytib, sotuvçiga aytadi.',
+            continueStory: true,
+            feedback: 'Sotuvçi adaşgan bölişi mumkin. Unga aytilsa, xatoni darrov tuzatadi.',
+            reflection: 'Sotuvçi ortiqça pul berganini qanday bilib qoladi?'
+          },
+          {
+            label: 'Pulni özida olib qoladi.',
+            continueStory: false,
+            feedback: 'Bu pul Kamolniki emas. Keçqurun sotuvçining hisobidan beş ming söm kam çiqadi.',
+            reflection: 'Sotuvçining örnida bölsangiz, nimani xohlardingiz?'
+          },
+          {
+            label: 'Pulni yana bir marta sanab köradi.',
+            continueStory: true,
+            feedback: 'Avval tekşirib oliş yaxşi fikr. Pul rostdan ham ortiqça bölsa, sotuvçiga aytiş mumkin.',
+            reflection: 'Hisobni tekşirişda kim yordam bera oladi?'
+          }
+        ]
+      },
+      {
+        name: 'Döstga javob',
+        speaker: 'Aziz',
+        title: 'Aziz boşqaça öylaydi.',
+        dialogue: 'Aziz: “Sotuvçining özi adaşdi-ku! Kel, bu pulga şirinlik olamiz”, dedi. Kamol nima deb javob beradi?',
+        ariaLabel: 'Ikkinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: '“U adaşgan bölsa ham, bu pul bizniki emas”, deydi.',
+            continueStory: true,
+            feedback: 'Birovning xatosi uning pulini bizniki qilib qöymaydi. Kamol buni döstiga xotirjam tuşuntirdi.',
+            reflection: 'Döstingizga “yöq” deyiş qiyin bölsa, nima deysiz?'
+          },
+          {
+            label: '“Kel, onamdan maslahat söraymiz”, deydi.',
+            continueStory: true,
+            feedback: 'Ikkilanganda işonçli katta odamdan maslahat söraş mumkin.',
+            reflection: 'Siz bunday paytda kimdan maslahat söraysiz?'
+          },
+          {
+            label: '“Mayli, baribir heç kim bilmaydi”, deydi.',
+            continueStory: false,
+            feedback: 'Heç kim bilmasa ham, pul sotuvçiniki bölib qoladi. Kamolning özi esa buni biladi.',
+            reflection: 'Heç kim körmaganda ham halol böliş nega muhim?'
+          }
+        ]
+      },
+      {
+        name: 'Pulni qaytariş',
+        speaker: 'Kamol',
+        title: 'Kamol biroz uyaldi.',
+        dialogue: 'Kamol dökonga qaytdi. Içkarida odam köp, u gapirişga uyaldi. Pulni qanday qaytarsa böladi?',
+        ariaLabel: 'Uçinçi vaziyat uçun tanlovlar',
+        choices: [
+          {
+            label: 'Navbatini kutib, “Keçirasiz, qaytimni köp beribsiz”, deydi.',
+            continueStory: true,
+            feedback: 'Qisqa va muloyim gap yetarli. Sotuvçi nima bölganini darrov tuşunadi.',
+            reflection: 'Şu gapni yana qanday aytiş mumkin?'
+          },
+          {
+            label: 'Akasidan birga kirişni söraydi.',
+            continueStory: true,
+            feedback: 'Uyalganda yaqin odamdan yordam söraş mumkin. Kamol akasi bilan birga pulni qaytaradi.',
+            reflection: 'Uyalganingizda sizga nima yordam beradi?'
+          },
+          {
+            label: 'Pulni peştaxtaga qöyib, indamay çiqib ketadi.',
+            continueStory: false,
+            feedback: 'Sotuvçi bu pul qayerdan kelganini bilmaydi. Uni boşqa birov olib qöyişi ham mumkin.',
+            reflection: 'Sotuvçiga tuşunarli bölişi uçun nima deyiş kerak?'
+          }
+        ]
+      }
+    ],
+    finish: {
+      title: 'Pul egasiga qaytdi.',
+      dialogue: 'Kamol beş ming sömni qaytardi. Sotuvçi: “Rahmat, adaşib ketibman”, dedi. Hamma adaşişi mumkin. Rostini aytsak, xatoni birga tuzatamiz.',
+      linkText: 'Mini-testga ötiş',
+      linkHref: '#test'
+    }
   }
 ];
