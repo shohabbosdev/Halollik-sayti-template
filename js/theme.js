@@ -15,7 +15,7 @@
   root.dataset.theme = read('halollik-theme', ['light', 'dark'])
     ?? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   root.dataset.matn = read('halollik-matn', ['oddiy', 'katta', 'eng-katta']) ?? 'oddiy';
-  root.dataset.alifbo = read('halollik-alifbo', ['yangi', 'amaldagi', 'kirill']) ?? 'yangi';
+  root.dataset.alifbo = read('halollik-alifbo', ['yangi', 'amaldagi', 'kirill']) ?? 'amaldagi';
 
   if (root.dataset.alifbo !== 'yangi') {
     // Matn ögirilgunça sahifa yaşiriladi; skript yuklanmasa ham körinib qoladi.

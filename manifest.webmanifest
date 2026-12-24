@@ -1,7 +1,7 @@
 {
-  "name": "Halollik — Işonç özimizdan boşlanadi",
+  "name": "Halollik — Ishonch o‘zimizdan boshlanadi",
   "short_name": "Halollik",
-  "description": "Halollik haqida bolalar uçun hikoyalar, öyin va test, kattalar uçun qöllanma.",
+  "description": "Halollik haqida bolalar uchun hikoyalar, o‘yin va test, kattalar uchun qo‘llanma.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#f6f7f2",

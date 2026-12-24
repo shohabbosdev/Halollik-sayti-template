@@ -6,7 +6,9 @@ ES modullari (`type="module"`) va Service Worker HTTP protokoli orqali işlaydi.
 Vercel’da sayt töğridan-töğri statik loyiha sifatida işlaydi.
 
 «Aa» tugmasi alifboni (yangi, amaldagi, kirill) va matn hajmini özgartiradi.
+Sayt birinçi marta amaldagi lotinda oçiladi, tanlov brauzerda saqlanadi.
 Matnlar faqat yangi alifboda yoziladi, qolgan ikkitasi avtomatik ögiriladi.
+Faqat `<meta>` teglari va `manifest.webmanifest` bevosita amaldagi lotinda yoziladi, çunki ular ögirilmaydi.
 
 Testlar: `npm test` (qöşimça paket örnatiş kerak emas).
 

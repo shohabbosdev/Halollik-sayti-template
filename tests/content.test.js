@@ -58,6 +58,15 @@ test('mavzular birga yoş guruhining hamma kartoçkalarini qamraydi', () => {
   assert.equal(cardsForAge('7-10', 'Ortiqça qaytim')[0].number, 1);
 });
 
+test('sahifa hamma modullarni oldindan yuklaydi', () => {
+  const html = readFileSync(new URL('index.html', root), 'utf8');
+  for (const folder of ['modules', 'data', 'utils']) {
+    for (const file of readdirSync(new URL(`js/${folder}/`, root))) {
+      assert.ok(html.includes(`<link rel="modulepreload" href="js/${folder}/${file}">`), file);
+    }
+  }
+});
+
 test('har bir hikoya röyxatdagi bitta yoş guruhiga tuşadi', () => {
   for (const story of STORIES) {
     const groups = STORY_GROUPS.filter(({ ages }) => story.ages.some((age) => ages.includes(age)));
