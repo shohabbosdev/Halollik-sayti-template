@@ -32,7 +32,7 @@ svg { display: block; }
 .site-header { position: relative; z-index: 5; border-bottom: 1px solid rgba(23, 45, 40, .08); }
 .header-inner { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 800; letter-spacing: -.9px; }
-.brand-dot { color: #77a86d; }
+.brand-dot { margin-left: -10px; color: #77a86d; } /* .brand dagi gap ni qoplaydi */
 .brand-mark { width: 35px; height: 35px; display: grid; place-items: center; background: var(--green); color: white; border-radius: 11px 11px 11px 3px; }
 .brand-mark svg { width: 20px; }
 .nav { display: flex; align-items: center; gap: 38px; margin-left: auto; }
