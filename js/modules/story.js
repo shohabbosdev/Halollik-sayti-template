@@ -1,5 +1,6 @@
 import { STORIES } from '../data/stories-data.js';
 import { setPressedState, updateFeedbackPanel, focusElement } from '../utils/dom.js';
+import { shiftChoices } from '../utils/order.js';
 
 function createEl(tag, className, text) {
   const el = document.createElement(tag);
@@ -69,7 +70,7 @@ function buildStoryCard(storyData, isInitial) {
     choicesGroup.setAttribute('role', 'group');
     choicesGroup.setAttribute('aria-label', sceneData.ariaLabel);
 
-    const choiceButtons = sceneData.choices.map((choiceData) => {
+    const choiceButtons = shiftChoices(sceneData.choices, index).map((choiceData) => {
       const btn = createEl('button', 'story-choice', choiceData.label);
       btn.type = 'button';
       btn.setAttribute('aria-pressed', 'false');

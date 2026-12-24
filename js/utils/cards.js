@@ -1,15 +1,10 @@
 import { STORIES } from '../data/stories-data.js';
 import { QUIZ_QUESTIONS } from '../data/quiz-data.js';
 import { AGE_GROUPS } from '../data/found-game-data.js';
+import { shiftChoices } from './order.js';
 
 const LETTERS = ['A', 'B', 'D', 'E'];
 const DEFAULT_QUESTION = 'Nega şunday qaror qildingiz?';
-
-/** Tavsiya etilgan javob doim birinçi turmasligi uçun tanlovlarni suradi. */
-function rotate(items, shift) {
-  const start = shift % items.length;
-  return [...items.slice(start), ...items.slice(0, start)];
-}
 
 function toCard({ source, title, text, choices }, index) {
   const recommended = choices.find((choice) => choice.recommended);
@@ -19,7 +14,7 @@ function toCard({ source, title, text, choices }, index) {
     title,
     text,
     question: recommended?.reflection ?? DEFAULT_QUESTION,
-    choices: rotate(choices, index + 1).map((choice, position) => ({ ...choice, letter: LETTERS[position] }))
+    choices: shiftChoices(choices, index).map((choice, position) => ({ ...choice, letter: LETTERS[position] }))
   };
 }
 

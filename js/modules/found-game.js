@@ -1,5 +1,6 @@
 import { AGE_GROUPS } from '../data/found-game-data.js';
 import { setPressedState, updateFeedbackPanel, focusElement } from '../utils/dom.js';
+import { shiftChoices } from '../utils/order.js';
 
 /**
  * «Egasi noma’lum xazina» interaktiv mashqini boshqaradi.
@@ -56,7 +57,7 @@ export function initFoundGame() {
     clearStage();
 
     const choiceButtons = [];
-    stage.choices.forEach((option) => {
+    shiftChoices(stage.choices, currentStage).forEach((option) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'game-choice';

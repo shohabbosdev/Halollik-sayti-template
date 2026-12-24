@@ -1,4 +1,4 @@
-const CACHE_NAME = 'halollik-v4';
+const CACHE_NAME = 'halollik-v5';
 const ASSETS = [
   '/',
   '/manifest.webmanifest',
@@ -8,6 +8,7 @@ const ASSETS = [
   '/js/utils/dom.js',
   '/js/utils/transliterate.js',
   '/js/utils/cards.js',
+  '/js/utils/order.js',
   '/js/data/stories-data.js',
   '/js/data/found-game-data.js',
   '/js/data/quiz-data.js',

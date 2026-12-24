@@ -33,6 +33,7 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/alphabet.js` — sahifadagi barça matnlarni tanlangan alifboga ötkazadi.
   - `js/utils/transliterate.js` — yangi alifbodan amaldagi lotin va kirillga ögiriş qoidalari.
   - `js/utils/cards.js` — saytdagi vaziyatlardan yoş guruhi böyiça çop etiladigan kartoçkalar yiğadi (hikoyaning yoşi `ages` maydonida).
+  - `js/utils/order.js` — tavsiya etilgan javob doim birinçi turmasligi uçun tanlovlar örnini almaştiradi.
   - `js/utils/dom.js` — umumiy DOM va qulaylik (A11y) yordamçi funksiyalari.
 - `manifest.webmanifest`, `sw.js` — PWA va offline kešlaş qöllab-quvvatlaşi.
 - `vercel.json`, `robots.txt`, `sitemap.xml` — Vercel xavfsizlik/keşlaş sozlamalari va SEO fayllari.

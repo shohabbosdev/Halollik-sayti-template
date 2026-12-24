@@ -5,6 +5,7 @@ import { STORIES } from '../js/data/stories-data.js';
 import { QUIZ_QUESTIONS } from '../js/data/quiz-data.js';
 import { AGE_GROUPS } from '../js/data/found-game-data.js';
 import { cardsForAge } from '../js/utils/cards.js';
+import { shiftChoices } from '../js/utils/order.js';
 import { isWinter } from '../js/modules/winter.js';
 
 const root = new URL('../', import.meta.url);
@@ -46,6 +47,17 @@ test('kartoçkalar har yoş uçun töliq va töğri javob doim bir harfda emas',
     assert.ok(new Set(firstRecommended).size > 1, age);
   }
   assert.ok(STORIES.every((story) => story.ages.every((age) => age in AGE_GROUPS)));
+});
+
+test('hikoya va öyinda tavsiya etilgan javob doim birinçi turmaydi', () => {
+  const sets = [
+    ...STORIES.map((story) => story.scenes.map((scene) => scene.choices.map((choice) => choice.continueStory))),
+    ...Object.values(AGE_GROUPS).map((group) => group.stages.map((stage) => stage.choices.map((choice) => choice.safe)))
+  ];
+  for (const scenes of sets) {
+    const firsts = scenes.map((choices, index) => shiftChoices(choices, index)[0]);
+    assert.ok(firsts.includes(false));
+  }
 });
 
 test('qiş bezagi yanvar oxirida tugaydi', () => {
