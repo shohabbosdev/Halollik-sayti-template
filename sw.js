@@ -1,4 +1,4 @@
-const CACHE_NAME = 'halollik-v8';
+const CACHE_NAME = 'halollik-v9';
 const ASSETS = [
   '/',
   '/manifest.webmanifest',

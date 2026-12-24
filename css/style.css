@@ -182,11 +182,14 @@ h1 span { color: var(--green); }
 .guide-card p { margin-top: 10px; color: var(--muted); font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.75; }
 .guide-actions { margin-top: 28px; }
 .guide-print { border: 0; cursor: pointer; }
-.cards-box { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 28px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
+.cards-box { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 28px; margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
 .cards-box h3 { font-size: calc(18px * var(--matn)); letter-spacing: -.4px; }
 .cards-box p { margin-top: 10px; color: var(--muted); font-family: var(--font-body); font-size: calc(14px * var(--matn)); line-height: 1.75; }
-.cards-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.cards-print { min-width: 0; padding: 16px 8px; border: 1px solid var(--accent-soft-border); border-radius: 10px; background: var(--accent-soft); color: var(--ink); cursor: pointer; font-size: calc(15px * var(--matn)); }
+.cards-ages { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 16px; }
+.cards-age { min-width: 0; min-height: 44px; padding: 10px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink); cursor: pointer; font-size: calc(13px * var(--matn)); font-weight: 800; }
+.cards-age:hover, .cards-age[aria-pressed="true"] { border-color: var(--accent-soft-border); background: var(--accent-soft); }
+.cards-topics { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cards-print { min-width: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); text-align: left; color: var(--ink); cursor: pointer; font-size: calc(15px * var(--matn)); }
 .cards-print:hover { border-color: var(--green); }
 .cards-print strong, .cards-print small { display: block; }
 .cards-print small { margin-top: 4px; color: var(--muted); font-size: calc(12px * var(--matn)); }

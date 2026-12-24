@@ -4,7 +4,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { STORIES } from '../js/data/stories-data.js';
 import { QUIZ_QUESTIONS } from '../js/data/quiz-data.js';
 import { AGE_GROUPS } from '../js/data/found-game-data.js';
-import { cardsForAge } from '../js/utils/cards.js';
+import { cardsForAge, topicsForAge } from '../js/utils/cards.js';
 import { shiftChoices } from '../js/utils/order.js';
 import { isWinter } from '../js/modules/winter.js';
 
@@ -47,6 +47,15 @@ test('kartoçkalar har yoş uçun töliq va töğri javob doim bir harfda emas',
     assert.ok(new Set(firstRecommended).size > 1, age);
   }
   assert.ok(STORIES.every((story) => story.ages.every((age) => age in AGE_GROUPS)));
+});
+
+test('mavzular birga yoş guruhining hamma kartoçkalarini qamraydi', () => {
+  for (const age of Object.keys(AGE_GROUPS)) {
+    const counts = topicsForAge(age).map((topic) => cardsForAge(age, topic).length);
+    assert.ok(counts.every((count) => count > 0), age);
+    assert.equal(counts.reduce((sum, count) => sum + count, 0), cardsForAge(age).length, age);
+  }
+  assert.equal(cardsForAge('7-10', 'Ortiqça qaytim')[0].number, 1);
 });
 
 test('hikoya va öyinda tavsiya etilgan javob doim birinçi turmaydi', () => {

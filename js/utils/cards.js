@@ -18,12 +18,9 @@ function toCard({ source, title, text, choices }, index) {
   };
 }
 
-/**
- * Tanlangan yoş guruhi uçun saytdagi vaziyatlardan kartoçkalar yiğadi.
- * @param {string} age `AGE_GROUPS` kaliti
- */
-export function cardsForAge(age) {
+function situationsForAge(age) {
   const game = AGE_GROUPS[age].stages.map((stage) => ({
+    topic: 'Topilma',
     source: `Topilma · ${stage.name}`,
     title: stage.title,
     text: stage.prompt,
@@ -32,6 +29,7 @@ export function cardsForAge(age) {
 
   const stories = STORIES.filter((story) => story.ages.includes(age)).flatMap((story) =>
     story.scenes.map((scene) => ({
+      topic: story.selectorTitle,
       source: `${story.selectorTitle} · ${scene.name}`,
       title: scene.title,
       text: scene.dialogue,
@@ -41,11 +39,26 @@ export function cardsForAge(age) {
     })));
 
   const quiz = age !== '7-10' ? [] : QUIZ_QUESTIONS.map((question) => ({
+    topic: 'Mini-test',
     source: 'Mini-test',
     title: 'Siz nima qilasiz?',
     text: question.legend,
     choices: question.options.map(({ label, feedback }) => ({ label, feedback, recommended: false }))
   }));
 
-  return [...game, ...stories, ...quiz].map(toCard);
+  return [...game, ...stories, ...quiz];
+}
+
+/**
+ * Tanlangan yoş guruhi uçun saytdagi vaziyatlardan kartoçkalar yiğadi.
+ * @param {string} age `AGE_GROUPS` kaliti
+ * @param {string} [topic] berilsa, faqat şu mavzu kartoçkalari
+ */
+export function cardsForAge(age, topic) {
+  return situationsForAge(age).filter((situation) => !topic || situation.topic === topic).map(toCard);
+}
+
+/** Yoş guruhidagi mavzular, saytdagi tartibda. */
+export function topicsForAge(age) {
+  return [...new Set(situationsForAge(age).map((situation) => situation.topic))];
 }
