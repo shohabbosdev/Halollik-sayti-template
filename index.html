@@ -27,9 +27,8 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
   <script src="js/theme.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -54,6 +53,23 @@
         <a href="#birga">Birga boşlaymiz</a>
       </nav>
       <a class="header-cta" href="#hikoya">Hikoyani boşlaş <span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="settings">
+        <button class="settings-toggle" type="button" aria-expanded="false" aria-controls="settings-panel" aria-label="Alifbo va matn hajmi" hidden><span translate="no" aria-hidden="true">Aa</span></button>
+        <div class="settings-panel" id="settings-panel" hidden>
+          <fieldset>
+            <legend>Alifbo</legend>
+            <label><input type="radio" name="alifbo" value="yangi"><span translate="no">Yangi <small>ş ç ö ğ</small></span></label>
+            <label><input type="radio" name="alifbo" value="amaldagi"><span translate="no">Amaldagi <small>sh ch o‘ g‘</small></span></label>
+            <label><input type="radio" name="alifbo" value="kirill"><span translate="no" lang="uz-Cyrl">Кирилл <small>ш ч ў ғ</small></span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Matn hajmi</legend>
+            <label><input type="radio" name="matn" value="oddiy"><span>Oddiy</span></label>
+            <label><input type="radio" name="matn" value="katta"><span>Katta</span></label>
+            <label><input type="radio" name="matn" value="eng-katta"><span>Eng katta</span></label>
+          </fieldset>
+        </div>
+      </div>
       <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Tun rejimiga ötiş">
         <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Tun</span>
       </button>

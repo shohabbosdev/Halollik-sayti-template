@@ -4,6 +4,8 @@ import { initQuiz } from './modules/quiz.js';
 import { initStories } from './modules/story.js';
 import { initFoundGame } from './modules/found-game.js';
 import { initPrint } from './modules/print.js';
+import { initAlphabet } from './modules/alphabet.js';
+import { initSettings } from './modules/settings.js';
 
 initThemeToggle();
 initNavigation();
@@ -11,6 +13,8 @@ initQuiz();
 initStories();
 initFoundGame();
 initPrint();
+initSettings();
+initAlphabet();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {

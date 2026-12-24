@@ -5,6 +5,11 @@ oçing (masalan, `npx serve .` yoki `python3 -m http.server`), çunki JavaScript
 ES modullari (`type="module"`) va Service Worker HTTP protokoli orqali işlaydi.
 Vercel’da sayt töğridan-töğri statik loyiha sifatida işlaydi.
 
+«Aa» tugmasi alifboni (yangi, amaldagi, kirill) va matn hajmini özgartiradi.
+Matnlar faqat yangi alifboda yoziladi, qolgan ikkitasi avtomatik ögiriladi.
+
+Testlar: `npm test` (qöşimça paket örnatiş kerak emas).
+
 Kun va tun rejimlari yuqoridagi tugma orqali almaştiriladi. Tanlangan rejim
 brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanadi.
 
@@ -13,7 +18,9 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
 - `index.html` — asosiy sahifa (semantik tuzilma, metodik qöllanma, çop etiş rejimi va JS’siz işlaydigan FAQ).
 - `404.html` — mavjud bölmagan manzillar uçun maxsus xato sahifasi.
 - `css/style.css` — CSS özgaruvçilar asosidagi yoruğ/qoronği rejim stillari, moslaşuvçan dizayn va `@media print` stillari.
-- `js/theme.js` — sahifa çizilişidan oldin kun/tun rejimini tanlaydi.
+- `js/theme.js` — sahifa çizilişidan oldin rejim, matn hajmi va alifboni tanlaydi.
+- `js/error-page.js` — 404 sahifasida tanlangan alifboni qöllaydi.
+- `tests/` — transliteratsiya, matnlar va oflayn röyxat uçun avtomatik testlar.
 - `js/app.js` — asosiy ES modul kirish nuqtasi; Service Worker’ni röyxatdan ötkazadi va quyidagi modullarni işga tuşiradi:
   - `js/modules/theme-toggle.js` — mavzu tugmasi va `theme-color` metasini boşqaradi.
   - `js/modules/navigation.js` — mobil menyuni oçiş va yopişni boşqaradi.
@@ -21,10 +28,13 @@ brauzerda saqlanadi; avval tanlov qilinmagan bölsa, qurilma sozlamasi qöllanad
   - `js/modules/story.js` — interaktiv hikoyalarni `js/data/stories-data.js` asosida yaratadi va boşqaradi.
   - `js/modules/found-game.js` — «Egasi noma’lum xazina» maşqini `js/data/found-game-data.js` asosida boşqaradi.
   - `js/modules/print.js` — metodik qöllanmani çop etiş / PDF saqlaş tugmasini boşqaradi.
+  - `js/modules/settings.js` — «Aa» paneli: alifbo va matn hajmini tanlaş, tanlovni saqlaş.
+  - `js/modules/alphabet.js` — sahifadagi barça matnlarni tanlangan alifboga ötkazadi.
+  - `js/utils/transliterate.js` — yangi alifbodan amaldagi lotin va kirillga ögiriş qoidalari.
   - `js/utils/dom.js` — umumiy DOM va qulaylik (A11y) yordamçi funksiyalari.
 - `manifest.webmanifest`, `sw.js` — PWA va offline kešlaş qöllab-quvvatlaşi.
 - `vercel.json`, `robots.txt`, `sitemap.xml` — Vercel xavfsizlik/keşlaş sozlamalari va SEO fayllari.
-- `assets/` — WebP/JPEG rasmlar, SVG favicon va PWA uçun PNG ikonkalar.
+- `assets/` — WebP/JPEG rasmlar, SVG favicon, PWA uçun PNG ikonkalar va şriftlar (DM Sans, Manrope; SIL OFL 1.1).
 
 ## Maxfiylik va pedagogik yondaşuv
 
